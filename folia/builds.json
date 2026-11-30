@@ -1,10 +1,10 @@
 {
   "26.3": {
-    "build": 29,
-    "time": "2026-11-28T20:56:46Z",
+    "build": 30,
+    "time": "2026-11-29T15:46:23Z",
     "channel": "STABLE",
-    "url": "https://fill-data.papermc.io/v1/objects/23ad3858f82e4d03cf2a61c6f5089ce3f1a2d1211b67895be8f7d4816130e714/folia-26.3-29.jar",
-    "sha256": "23ad3858f82e4d03cf2a61c6f5089ce3f1a2d1211b67895be8f7d4816130e714",
+    "url": "https://fill-data.papermc.io/v1/objects/a49e498c4973edbd1aaac2ca72da72e06ad8d423842f6a9595fab60e33f07cab/folia-26.3-30.jar",
+    "sha256": "a49e498c4973edbd1aaac2ca72da72e06ad8d423842f6a9595fab60e33f07cab",
     "server": {
       "filename": "mojang_26.3.jar",
       "sha256": "d052f14d7a173734fba553711e5b570162e2f2a313267ee31a21b975a679be64",
