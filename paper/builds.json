@@ -1,10 +1,10 @@
 {
   "26.3": {
-    "build": 270,
-    "time": "2026-11-29T15:27:09Z",
+    "build": 273,
+    "time": "2026-12-01T09:41:35Z",
     "channel": "STABLE",
-    "url": "https://fill-data.papermc.io/v1/objects/23a8affe49e26addf19750811901b231af6276eecd0d62de6c665878a2610cb3/paper-26.3-270.jar",
-    "sha256": "23a8affe49e26addf19750811901b231af6276eecd0d62de6c665878a2610cb3",
+    "url": "https://fill-data.papermc.io/v1/objects/2279e4e07120679c8847eee24565b37494b8189b7fd9f33767a3757f2f041364/paper-26.3-273.jar",
+    "sha256": "2279e4e07120679c8847eee24565b37494b8189b7fd9f33767a3757f2f041364",
     "server": {
       "filename": "mojang_26.3.jar",
       "sha256": "d052f14d7a173734fba553711e5b570162e2f2a313267ee31a21b975a679be64",
