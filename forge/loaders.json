@@ -3569,16 +3569,16 @@
     "installerDependencies": [],
     "minecraftArguments": null
   },
-  "6.5.0.489": {
-    "version": "6.5.0.489",
+  "6.4.2.448": {
+    "version": "6.4.2.448",
     "dependencies": [],
     "mainClass": null,
     "installer": null,
     "installerDependencies": [],
     "minecraftArguments": null
   },
-  "6.4.2.448": {
-    "version": "6.4.2.448",
+  "6.5.0.489": {
+    "version": "6.5.0.489",
     "dependencies": [],
     "mainClass": null,
     "installer": null,
@@ -3611,6 +3611,14 @@
   },
   "6.0.0.329": {
     "version": "6.0.0.329",
+    "dependencies": [],
+    "mainClass": null,
+    "installer": null,
+    "installerDependencies": [],
+    "minecraftArguments": null
+  },
+  "5.0.0.326": {
+    "version": "5.0.0.326",
     "dependencies": [],
     "mainClass": null,
     "installer": null,
