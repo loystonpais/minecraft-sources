@@ -15487,6 +15487,14 @@
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.118/neoforge-26.3.0.118-universal.jar",
     "hash": "sha1-3mlxQw2xW596YnAt+yQYuOR5QYU="
   },
+  "net.neoforged:neoforge:26.3.0.119:installer": {
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.119/neoforge-26.3.0.119-installer.jar",
+    "hash": "sha1-CI6wpE92RK2G/WWjXzDhya0ncj0="
+  },
+  "net.neoforged:neoforge:26.3.0.119:universal": {
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.119/neoforge-26.3.0.119-universal.jar",
+    "hash": "sha1-z0hvmxEQzSboQanJR0MhIBfHT7Q="
+  },
   "net.neoforged:neoforge:26.3.0.95:installer": {
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.95/neoforge-26.3.0.95-installer.jar",
     "hash": "sha1-qEivrAZP/g4kS/fCE2+7/IYvnJc="
