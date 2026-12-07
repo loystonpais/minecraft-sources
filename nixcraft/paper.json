@@ -1,5 +1,6 @@
 {
   "versions": [
+    "26.4-rc-1",
     "26.3",
     "26.3-rc-3",
     "26.2",
@@ -817,6 +818,17 @@
         "hash": "sha256-xwhw8AxAJNgp4VT35fTohbAt2HmRcmozCNgfUTly8/w="
       },
       "hash": "sha256-M3cgeNkunbsCdgLaAWUk7ymvW0wS6t2sH+JGWwEQgYU="
+    },
+    "26.4-rc-1": {
+      "build": 35,
+      "channel": "ALPHA",
+      "url": "https://fill-data.papermc.io/v1/objects/b5634c2dbeb33850b33c9856c4133cba4620ce7c0077e49e0a38518cfc51f478/paper-26.4-rc-1-35.jar",
+      "server": {
+        "filename": "mojang_26.4-rc-1.jar",
+        "url": "https://piston-data.mojang.com/v1/objects/5beed0a6d37bae91cc6553a71298a7c3db0af5e8/server.jar",
+        "hash": "sha256-PP84STgzPnatBsLTO6Ffmprd9uKEuatA2YeQN/ThChs="
+      },
+      "hash": "sha256-tWNMLb6zOFCzPJhWxBM8ukYgznwAd+SeCjhRjPxR9Hg="
     }
   }
 }

@@ -814,5 +814,17 @@
       "sha256": "c70870f00c4024d829e154f7e5f4e885b02dd87991726a3308d81f513972f3fc",
       "url": "https://launcher.mojang.com/v1/objects/952438ac4e01b4d115c5fc38f891710c4941df29/server.jar"
     }
+  },
+  "26.4-rc-1": {
+    "build": 35,
+    "time": "2026-12-07T02:23:59Z",
+    "channel": "ALPHA",
+    "url": "https://fill-data.papermc.io/v1/objects/b5634c2dbeb33850b33c9856c4133cba4620ce7c0077e49e0a38518cfc51f478/paper-26.4-rc-1-35.jar",
+    "sha256": "b5634c2dbeb33850b33c9856c4133cba4620ce7c0077e49e0a38518cfc51f478",
+    "server": {
+      "filename": "mojang_26.4-rc-1.jar",
+      "sha256": "3cff384938333e76ad06c2d33ba15f9a9addf6e284b9ab40d9879037f4e10a1b",
+      "url": "https://piston-data.mojang.com/v1/objects/5beed0a6d37bae91cc6553a71298a7c3db0af5e8/server.jar"
+    }
   }
 }

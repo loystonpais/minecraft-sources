@@ -504,7 +504,7 @@
     "tarball_url": "https://api.github.com/repos/tesselslate/waywall/tarball/0.2026.10.11",
     "zipball_url": "https://api.github.com/repos/tesselslate/waywall/zipball/0.2026.10.11",
     "body": "This prerelease contains a set of prebuilt binary packages which are up to date as of October 11th, 2026 (from 0265dc4e48f579706fcf651f2db8d9781c10ddef).\r\n\r\nMajor changes since 0.2026.06.13:\r\n- Added support for Minecraft 26.3 (@me-nx)\r\n- Added support for raw input sensitivity multiplier (@me-nx)\r\n- Fixed a crash when using River 0.4\r\n- Fixed the River crash fix causing a crash when using Jay (@stateforests)\r\n\r\nMinor changes since 0.2026.06.13:\r\n- Subprocesses are killed with SIGTERM instead of SIGKILL (@lesarxd)\r\n- Added logging for `XDG_SESSION_DESKTOP` (@me-nx)\r\n- Fixed MCSR Launcher instances not being recognized (@me-nx)\r\n- Fixed a typo in a log message\r\n- Fixed a crash when spawned subprocesses exit on NVIDIA systems\r\n- Fixed a crash when the same coroutine resumes more than once",
-    "mentions_count": 3
+    "mentions_count": 2
   },
   {
     "url": "https://api.github.com/repos/tesselslate/waywall/releases/339025262",
