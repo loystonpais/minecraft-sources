@@ -1,9 +1,21 @@
 {
   "26.3": [
     {
+      "version": "66.1.11",
+      "releaseTime": "2026-12-07T20:00:22+00:00",
+      "recommended": true,
+      "sha256": "aa07165411fe40ee9e3978fc0fe678f821af619d7004b615f34fb38cc87513ae"
+    },
+    {
+      "version": "66.1.10",
+      "releaseTime": "2026-12-07T19:52:57+00:00",
+      "recommended": false,
+      "sha256": "9380232848e9311d17c523dd66c5f21c37acb848e17c497b9c95cac481c0a79a"
+    },
+    {
       "version": "66.1.9",
       "releaseTime": "2026-11-18T21:10:31+00:00",
-      "recommended": true,
+      "recommended": false,
       "sha256": "a72612678f940a502f3ec627d5fc24b36c9e2ff2ff94087859ad11f8bf80229d"
     },
     {

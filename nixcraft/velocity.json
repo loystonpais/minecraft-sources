@@ -173,10 +173,10 @@
       "hash": "sha256-CES8q9zbT1uHWQb9TDNlvBu3aRjkK8WV7YitGVJY3XU="
     },
     "4.3.2-SNAPSHOT": {
-      "build": 53,
+      "build": 54,
       "channel": "BETA",
-      "url": "https://fill-data.papermc.io/v1/objects/59c2e8941d008ab43e3974a02fd7f0ec69cb0d5fd1953ce3934faaecce84b7e1/velocity-4.3.2-SNAPSHOT-53.jar",
-      "hash": "sha256-WcLolB0AirQ+OXSgL9fw7GnLDV/RlTzjk0+q7M6Et+E="
+      "url": "https://fill-data.papermc.io/v1/objects/d6d54f838b19066b5093e001cd35f278041487e8e9a637f71cc518df0f28bd94/velocity-4.3.2-SNAPSHOT-54.jar",
+      "hash": "sha256-1tVPg4sZBmtQk+ABzTXyeAQUh+jppjf3HMUY3w8ovZQ="
     }
   }
 }

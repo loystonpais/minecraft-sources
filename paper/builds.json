@@ -816,15 +816,27 @@
     }
   },
   "26.4-rc-1": {
-    "build": 35,
-    "time": "2026-12-07T02:23:59Z",
+    "build": 45,
+    "time": "2026-12-07T13:51:21Z",
     "channel": "ALPHA",
-    "url": "https://fill-data.papermc.io/v1/objects/b5634c2dbeb33850b33c9856c4133cba4620ce7c0077e49e0a38518cfc51f478/paper-26.4-rc-1-35.jar",
-    "sha256": "b5634c2dbeb33850b33c9856c4133cba4620ce7c0077e49e0a38518cfc51f478",
+    "url": "https://fill-data.papermc.io/v1/objects/12a45858948304bf848a2e03daffd46782bf92f83abf170c651a3c4bb2592639/paper-26.4-rc-1-45.jar",
+    "sha256": "12a45858948304bf848a2e03daffd46782bf92f83abf170c651a3c4bb2592639",
     "server": {
       "filename": "mojang_26.4-rc-1.jar",
       "sha256": "3cff384938333e76ad06c2d33ba15f9a9addf6e284b9ab40d9879037f4e10a1b",
       "url": "https://piston-data.mojang.com/v1/objects/5beed0a6d37bae91cc6553a71298a7c3db0af5e8/server.jar"
+    }
+  },
+  "26.4-rc-2": {
+    "build": 48,
+    "time": "2026-12-07T18:42:06Z",
+    "channel": "ALPHA",
+    "url": "https://fill-data.papermc.io/v1/objects/d6a8c8f2a9856da689ff3a702c280591cc33384fef41c246f0850153ee8f214a/paper-26.4-rc-2-48.jar",
+    "sha256": "d6a8c8f2a9856da689ff3a702c280591cc33384fef41c246f0850153ee8f214a",
+    "server": {
+      "filename": "mojang_26.4-rc-2.jar",
+      "sha256": "66938343a3d5ec3db3a4baf0c7926e2c1ab028a00e261275cb929adf62618080",
+      "url": "https://piston-data.mojang.com/v1/objects/da315bf704ae877f94da7f535e7ce13fdc88fe05/server.jar"
     }
   }
 }
