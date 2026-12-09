@@ -1,5 +1,10 @@
 [
   {
+    "maven": "net.fabricmc:intermediary:26.4",
+    "version": "26.4",
+    "stable": true
+  },
+  {
     "maven": "net.fabricmc:intermediary:26.4-rc-2",
     "version": "26.4-rc-2",
     "stable": true

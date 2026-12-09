@@ -1,4 +1,9 @@
 {
+  "26.4": {
+    "dependencies": [
+      "net.fabricmc:intermediary:26.4"
+    ]
+  },
   "26.4-rc-2": {
     "dependencies": [
       "net.fabricmc:intermediary:26.4-rc-2"

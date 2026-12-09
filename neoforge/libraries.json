@@ -99,6 +99,10 @@
     "url": "https://libraries.minecraft.net/com/google/errorprone/error_prone_annotations/2.48.0/error_prone_annotations-2.48.0.jar",
     "sha1": "bbe30942a31d1778c74cb272321267eca82dc708"
   },
+  "com.google.errorprone:error_prone_annotations:2.52.0": {
+    "url": "https://libraries.minecraft.net/com/google/errorprone/error_prone_annotations/2.52.0/error_prone_annotations-2.52.0.jar",
+    "sha1": "83177bbb5db5bfe120666ae93fdaf44625ad7a7d"
+  },
   "com.google.guava:failureaccess:1.0.1": {
     "url": "https://libraries.minecraft.net/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar",
     "sha1": "1dcf1de382a0bf95a3d8b0849546c88bac1292c9"
@@ -475,6 +479,10 @@
     "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/earlydisplay/12.0.17/earlydisplay-12.0.17.jar",
     "sha1": "acee53efe1ca73e298f81588531767142d210370"
   },
+  "net.neoforged.fancymodloader:earlydisplay:13.0.0": {
+    "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/earlydisplay/13.0.0/earlydisplay-13.0.0.jar",
+    "sha1": "ffb56e6a27fdaef76c8e70b3f1a679bd0eece2a4"
+  },
   "net.neoforged.fancymodloader:earlydisplay:2.0.17": {
     "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/earlydisplay/2.0.17/earlydisplay-2.0.17.jar",
     "sha1": "d6af13e1290e79c7e4501a097cdd1bd50531f5f3"
@@ -606,6 +614,10 @@
   "net.neoforged.fancymodloader:loader:12.0.17": {
     "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/12.0.17/loader-12.0.17.jar",
     "sha1": "839a0248253c0799f3816070abf5e2949383b45a"
+  },
+  "net.neoforged.fancymodloader:loader:13.0.0": {
+    "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/13.0.0/loader-13.0.0.jar",
+    "sha1": "172f9e53ad657b575a09c6b67fb97f86ee01347b"
   },
   "net.neoforged.fancymodloader:loader:2.0.17": {
     "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/2.0.17/loader-2.0.17.jar",
@@ -1330,6 +1342,14 @@
   "net.neoforged:neoforge:26.3.0.99:universal": {
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.99/neoforge-26.3.0.99-universal.jar",
     "sha1": "215117e7a679a38b75f88b5d4254adaffd596452"
+  },
+  "net.neoforged:neoforge:26.4.0.0-beta:installer": {
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.0.0-beta/neoforge-26.4.0.0-beta-installer.jar",
+    "sha1": "aa6c110cdadb85d8cd6e1e4eabd60c0c60d3c25e"
+  },
+  "net.neoforged:neoforge:26.4.0.0-beta:universal": {
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.0.0-beta/neoforge-26.4.0.0-beta-universal.jar",
+    "sha1": "9001f0bfbb3cd300869903629e0c801be50b5f9c"
   },
   "net.neoforged:neoforgespi:8.0.0": {
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoforgespi/8.0.0/neoforgespi-8.0.0.jar",
