@@ -844,15 +844,15 @@
       "hash": "sha256-5fhxi2w+mqBz+ooQ13kAqZlD9rxEg1sRHumsKC3uZZM="
     },
     "26.4": {
-      "build": 53,
+      "build": 58,
       "channel": "ALPHA",
-      "url": "https://fill-data.papermc.io/v1/objects/1972d2686263cb3419436c0bf3f3a688c7ea870cd415afdee46acc6d52d0af58/paper-26.4-53.jar",
+      "url": "https://fill-data.papermc.io/v1/objects/395dd5752a5f327f63ad8581fe16ba7145395342a226dccaa4c1a6c8206aab26/paper-26.4-58.jar",
       "server": {
         "filename": "mojang_26.4.jar",
         "url": "https://piston-data.mojang.com/v1/objects/61082a6d523bb729ae1e775a0c3c74bdee576c27/server.jar",
         "hash": "sha256-G3EIAi1ziqVYrkg0zDYfn8AIL2O51JYvIbGRhm5iRl0="
       },
-      "hash": "sha256-GXLSaGJjyzQZQ2wL8/OmiMfqhwzUFa/e5GrMbVLQr1g="
+      "hash": "sha256-OV3VdSpfMn9jrYWB/ha6cUU5U0KiJtzKpMGmyCBqqyY="
     }
   }
 }
