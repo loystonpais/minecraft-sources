@@ -840,11 +840,11 @@
     }
   },
   "26.4": {
-    "build": 53,
-    "time": "2026-12-08T20:29:56Z",
+    "build": 58,
+    "time": "2026-12-10T00:15:03Z",
     "channel": "ALPHA",
-    "url": "https://fill-data.papermc.io/v1/objects/1972d2686263cb3419436c0bf3f3a688c7ea870cd415afdee46acc6d52d0af58/paper-26.4-53.jar",
-    "sha256": "1972d2686263cb3419436c0bf3f3a688c7ea870cd415afdee46acc6d52d0af58",
+    "url": "https://fill-data.papermc.io/v1/objects/395dd5752a5f327f63ad8581fe16ba7145395342a226dccaa4c1a6c8206aab26/paper-26.4-58.jar",
+    "sha256": "395dd5752a5f327f63ad8581fe16ba7145395342a226dccaa4c1a6c8206aab26",
     "server": {
       "filename": "mojang_26.4.jar",
       "sha256": "1b7108022d738aa558ae4834cc361f9fc0082f63b9d4962f21b191866e62465d",
