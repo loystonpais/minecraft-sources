@@ -2313,6 +2313,9 @@
     }
   },
   "mappings": {
+    "26.4.1-rc-1": [
+      "net.fabricmc:intermediary:26.4.1-rc-1"
+    ],
     "26.4": [
       "net.fabricmc:intermediary:26.4"
     ],
