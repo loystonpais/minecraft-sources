@@ -168,10 +168,10 @@
     "sha256": "0844bcabdcdb4f5b875906fd4c3365bc1bb76918e42bc595ed88ad195258dd75"
   },
   "4.3.2-SNAPSHOT": {
-    "build": 56,
-    "time": "2026-12-09T17:24:52.505Z",
+    "build": 59,
+    "time": "2026-12-11T05:20:51Z",
     "channel": "BETA",
-    "url": "https://fill-data.papermc.io/v1/objects/b0f6f8cc2e626da9a9064a88f6d1057cc541b2deb3816775e8520f100baa1111/velocity-4.3.2-SNAPSHOT-56.jar",
-    "sha256": "b0f6f8cc2e626da9a9064a88f6d1057cc541b2deb3816775e8520f100baa1111"
+    "url": "https://fill-data.papermc.io/v1/objects/6622980619aead6af068aa92cc4d0b2078c1e1e58720d17afde213149397c9df/velocity-4.3.2-SNAPSHOT-59.jar",
+    "sha256": "6622980619aead6af068aa92cc4d0b2078c1e1e58720d17afde213149397c9df"
   }
 }

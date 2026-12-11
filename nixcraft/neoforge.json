@@ -1,6 +1,6 @@
 {
   "versions": [
-    "26.4.0.4-beta",
+    "26.4.0.16-beta",
     "26.3.0.119",
     "26.2.0.95",
     "26.1.2.130",
@@ -36,7 +36,7 @@
     "47.1.106"
   ],
   "game_versions": {
-    "26.4": "26.4.0.4-beta",
+    "26.4": "26.4.0.16-beta",
     "26.3": "26.3.0.119",
     "26.2": "26.2.0.95",
     "26.1.2": "26.1.2.130",
@@ -72,7 +72,7 @@
     "1.20.1": "47.1.106"
   },
   "loaders": {
-    "26.4.0.4-beta": {
+    "26.4.0.16-beta": {
       "dependencies": [
         "io.github.zekerzhayard:ForgeWrapper:prism-2026-08-01",
         "net.neoforged.fancymodloader:earlydisplay:13.0.0",
@@ -104,7 +104,7 @@
         "org.jline:jline-terminal:3.20.0"
       ],
       "mainClass": "io.github.zekerzhayard.forgewrapper.installer.Main",
-      "installer": "net.neoforged:neoforge:26.4.0.4-beta:installer",
+      "installer": "net.neoforged:neoforge:26.4.0.16-beta:installer",
       "installerDependencies": [
         "net.neoforged.fancymodloader:earlydisplay:13.0.0",
         "net.neoforged.fancymodloader:loader:13.0.0",
@@ -134,7 +134,7 @@
         "com.google.j2objc:j2objc-annotations:3.1",
         "org.jline:jline-terminal:3.20.0",
         "net.neoforged.installertools:installertools:4.0.17:fatjar",
-        "net.neoforged:neoforge:26.4.0.4-beta:universal"
+        "net.neoforged:neoforge:26.4.0.16-beta:universal"
       ],
       "minecraftArguments": {
         "--username": "${auth_player_name}",
@@ -146,7 +146,7 @@
         "--accessToken": "${auth_access_token}",
         "--userType": "${user_type}",
         "--versionType": "${version_type}",
-        "--fml.neoForgeVersion": "26.4.0.4-beta",
+        "--fml.neoForgeVersion": "26.4.0.16-beta",
         "--fml.mcVersion": "26.4",
         "--fml.neoFormVersion": "1"
       }
