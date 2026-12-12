@@ -1,6 +1,18 @@
 {
   "26.4": [
     {
+      "version": "67.0.4",
+      "releaseTime": "2026-12-11T19:06:03+00:00",
+      "recommended": false,
+      "sha256": "bd10774d0f5189190bd1c9bac977d3e0ce4431c2abc150896e75ac955da54239"
+    },
+    {
+      "version": "67.0.3",
+      "releaseTime": "2026-12-11T18:55:23+00:00",
+      "recommended": false,
+      "sha256": "73015b20dc20f991dedbc85232077da3a045d45b335489755abe30c41de02c86"
+    },
+    {
       "version": "67.0.2",
       "releaseTime": "2026-12-11T01:09:48+00:00",
       "recommended": false,
