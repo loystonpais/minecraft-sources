@@ -12199,6 +12199,10 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/26.2-65.1.7/fmlcore-26.2-65.1.7.jar",
     "hash": "sha1-/XopFFdgB1ZC+gIRYtbLwRZd78M="
   },
+  "net.minecraftforge:fmlcore:26.2-65.1.8": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/26.2-65.1.8/fmlcore-26.2-65.1.8.jar",
+    "hash": "sha1-/XopFFdgB1ZC+gIRYtbLwRZd78M="
+  },
   "net.minecraftforge:fmlcore:26.3-66.0.13": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/26.3-66.0.13/fmlcore-26.3-66.0.13.jar",
     "hash": "sha1-teTMxX23lKI9A7AmNevg6wVNTu4="
@@ -12365,6 +12369,10 @@
   },
   "net.minecraftforge:fmlearlydisplay:26.2-65.1.7": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/26.2-65.1.7/fmlearlydisplay-26.2-65.1.7.jar",
+    "hash": "sha1-YjhPaSTlSWhvW6t1R5c8pe2uQhE="
+  },
+  "net.minecraftforge:fmlearlydisplay:26.2-65.1.8": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/26.2-65.1.8/fmlearlydisplay-26.2-65.1.8.jar",
     "hash": "sha1-YjhPaSTlSWhvW6t1R5c8pe2uQhE="
   },
   "net.minecraftforge:fmlearlydisplay:26.3-66.0.13": {
@@ -12575,6 +12583,10 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/26.2-65.1.7/fmlloader-26.2-65.1.7.jar",
     "hash": "sha1-iAhw2dCjapU9Zr5NFquijTMuxmM="
   },
+  "net.minecraftforge:fmlloader:26.2-65.1.8": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/26.2-65.1.8/fmlloader-26.2-65.1.8.jar",
+    "hash": "sha1-T9XX1ot3TulseoWl06QlhlaXdYc="
+  },
   "net.minecraftforge:fmlloader:26.3-66.0.13": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/26.3-66.0.13/fmlloader-26.3-66.0.13.jar",
     "hash": "sha1-ZI5lrVNsDDIea9h97f75kBuS4F4="
@@ -12662,6 +12674,10 @@
   "net.minecraftforge:forge-transformers:26.2-65.1.7": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge-transformers/26.2-65.1.7/forge-transformers-26.2-65.1.7.jar",
     "hash": "sha1-C5P5HtQCyXLuF7LAsB/8RKyiQDo="
+  },
+  "net.minecraftforge:forge-transformers:26.2-65.1.8": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge-transformers/26.2-65.1.8/forge-transformers-26.2-65.1.8.jar",
+    "hash": "sha1-GwLDA4DiFwQQFNH67f3kSMdI8vA="
   },
   "net.minecraftforge:forge-transformers:26.3-66.0.13": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge-transformers/26.3-66.0.13/forge-transformers-26.3-66.0.13.jar",
@@ -13383,6 +13399,18 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.2-65.1.7/forge-26.2-65.1.7-universal.jar",
     "hash": "sha1-HBlSYdVaipJyvHQZHVNhm2+iu2k="
   },
+  "net.minecraftforge:forge:26.2-65.1.8:installer": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.2-65.1.8/forge-26.2-65.1.8-installer.jar",
+    "hash": "sha1-AlgJ4tU5Zv+U0Dd5WskiDNwKYOY="
+  },
+  "net.minecraftforge:forge:26.2-65.1.8:shim": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.2-65.1.8/forge-26.2-65.1.8-shim.jar",
+    "hash": "sha1-q5T7wHfoBRkWla/u30s7ld5M/d4="
+  },
+  "net.minecraftforge:forge:26.2-65.1.8:universal": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.2-65.1.8/forge-26.2-65.1.8-universal.jar",
+    "hash": "sha1-2MsHvEaDxhibxIw34YuSuebNlEk="
+  },
   "net.minecraftforge:forge:26.3-66.0.13:installer": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.3-66.0.13/forge-26.3-66.0.13-installer.jar",
     "hash": "sha1-8MdMlDW1tU4PDMl/E8HTm9fS1Js="
@@ -13795,6 +13823,10 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/26.2-65.1.7/javafmllanguage-26.2-65.1.7.jar",
     "hash": "sha1-VR14iwaFl/KBxiU6U70MtHCTVLs="
   },
+  "net.minecraftforge:javafmllanguage:26.2-65.1.8": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/26.2-65.1.8/javafmllanguage-26.2-65.1.8.jar",
+    "hash": "sha1-GtDQ9L6Rz0K+ve6/DDFTzSwpdr8="
+  },
   "net.minecraftforge:javafmllanguage:26.3-66.0.13": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/26.3-66.0.13/javafmllanguage-26.3-66.0.13.jar",
     "hash": "sha1-udx54crClJBnm7s11q8mQs7jMoo="
@@ -13989,6 +14021,10 @@
   },
   "net.minecraftforge:lowcodelanguage:26.2-65.1.7": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/26.2-65.1.7/lowcodelanguage-26.2-65.1.7.jar",
+    "hash": "sha1-GeMzulairqLOTVoxwXwAZe4TcYI="
+  },
+  "net.minecraftforge:lowcodelanguage:26.2-65.1.8": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/26.2-65.1.8/lowcodelanguage-26.2-65.1.8.jar",
     "hash": "sha1-GeMzulairqLOTVoxwXwAZe4TcYI="
   },
   "net.minecraftforge:lowcodelanguage:26.3-66.0.13": {
@@ -14197,6 +14233,10 @@
   },
   "net.minecraftforge:mclanguage:26.2-65.1.7": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/mclanguage/26.2-65.1.7/mclanguage-26.2-65.1.7.jar",
+    "hash": "sha1-CMNWBIJB1Q2RVCAkzehLqLUd1x0="
+  },
+  "net.minecraftforge:mclanguage:26.2-65.1.8": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/mclanguage/26.2-65.1.8/mclanguage-26.2-65.1.8.jar",
     "hash": "sha1-CMNWBIJB1Q2RVCAkzehLqLUd1x0="
   },
   "net.minecraftforge:mclanguage:26.3-66.0.13": {
@@ -15766,6 +15806,14 @@
   "net.neoforged:neoforge:26.4.0.21-beta:universal": {
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.0.21-beta/neoforge-26.4.0.21-beta-universal.jar",
     "hash": "sha1-BXIvsOCZNRZxrn5PehxEFK1po+E="
+  },
+  "net.neoforged:neoforge:26.4.0.25-beta:installer": {
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.0.25-beta/neoforge-26.4.0.25-beta-installer.jar",
+    "hash": "sha1-Bzh4z0ZHa9QCk+dmPd3A/SsuYhM="
+  },
+  "net.neoforged:neoforge:26.4.0.25-beta:universal": {
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.0.25-beta/neoforge-26.4.0.25-beta-universal.jar",
+    "hash": "sha1-pG2Q5tgHSOVgLHsFHWjoK1gKoTs="
   },
   "net.neoforged:neoforge:26.4.0.4-beta:installer": {
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.0.4-beta/neoforge-26.4.0.4-beta-installer.jar",

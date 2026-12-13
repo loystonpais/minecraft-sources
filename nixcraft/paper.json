@@ -74,15 +74,15 @@
   ],
   "builds": {
     "26.3": {
-      "build": 273,
+      "build": 277,
       "channel": "STABLE",
-      "url": "https://fill-data.papermc.io/v1/objects/2279e4e07120679c8847eee24565b37494b8189b7fd9f33767a3757f2f041364/paper-26.3-273.jar",
+      "url": "https://fill-data.papermc.io/v1/objects/7b1ede07ecd07adea3b6fa1f6438a4e05c9ad7884306f9f91529e702be66c425/paper-26.3-277.jar",
       "server": {
         "filename": "mojang_26.3.jar",
         "url": "https://piston-data.mojang.com/v1/objects/33680f5f2ac32864d6d7cf5e56a705fdb3e05f4c/server.jar",
         "hash": "sha256-0FLxTXoXNzT7pVNxHltXAWLi8qMTJn7jGiG5daZ5vmQ="
       },
-      "hash": "sha256-Innk4HEgZ5yIR+7iRWWzdJS4GJt/2fM3Z6N1fy8EE2Q="
+      "hash": "sha256-ex7eB+zQet6jtvofZDik4Fya14hDBvn5FSnnAr5mxCU="
     },
     "26.3-rc-3": {
       "build": 1,
@@ -140,15 +140,15 @@
       "hash": "sha256-Q9CO1Sx69On3J2kSJQGlwV+Zx6zgxCij7vBA/T9v28U="
     },
     "1.21.11": {
-      "build": 132,
+      "build": 133,
       "channel": "STABLE",
-      "url": "https://fill-data.papermc.io/v1/objects/5ffef465eeeb5f2a3c23a24419d97c51afd7dbb4923ff42df9a3f58bba1ccfba/paper-1.21.11-132.jar",
+      "url": "https://fill-data.papermc.io/v1/objects/2b1e11c038d4ea44d7932c3bbd00c41b120f7e5b7824dd008fdc4dd18e5e8db1/paper-1.21.11-133.jar",
       "server": {
         "filename": "mojang_1.21.11.jar",
         "url": "https://piston-data.mojang.com/v1/objects/64bb6d763bed0a9f1d632ec347938594144943ed/server.jar",
         "hash": "sha256-+DuOCThlgG+THH40quQbF31MB2M1Jj3RJMddbWXdFyY="
       },
-      "hash": "sha256-X/70Ze7rXyo8I6JEGdl8Ua/X27SSP/Qt+aP1i7ocz7o="
+      "hash": "sha256-Kx4RwDjU6kTXkyw7vQDEGxIPflt4JN0Aj9xN0Y5ejbE="
     },
     "1.21.11-rc3": {
       "build": 31,
@@ -844,15 +844,15 @@
       "hash": "sha256-5fhxi2w+mqBz+ooQ13kAqZlD9rxEg1sRHumsKC3uZZM="
     },
     "26.4": {
-      "build": 64,
+      "build": 65,
       "channel": "ALPHA",
-      "url": "https://fill-data.papermc.io/v1/objects/0836f9303b8a4e5b251c6029965f81447105d6123247a9e53ed9c212a47a6bea/paper-26.4-64.jar",
+      "url": "https://fill-data.papermc.io/v1/objects/f0904dab9d0c12cf3880fb95021337aa1a0d58ac77c3474c14b7df60d17b414f/paper-26.4-65.jar",
       "server": {
         "filename": "mojang_26.4.jar",
         "url": "https://piston-data.mojang.com/v1/objects/61082a6d523bb729ae1e775a0c3c74bdee576c27/server.jar",
         "hash": "sha256-G3EIAi1ziqVYrkg0zDYfn8AIL2O51JYvIbGRhm5iRl0="
       },
-      "hash": "sha256-CDb5MDuKTlslHGApll+BRHEF1hIyR6nlPtnCEqR6a+o="
+      "hash": "sha256-8JBNq50MEs84gPuVAhM3qhoNWKx3w0dMFLffYNF7QU8="
     }
   }
 }
