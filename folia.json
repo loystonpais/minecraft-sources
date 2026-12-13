@@ -16,15 +16,15 @@
   ],
   "builds": {
     "26.3": {
-      "build": 30,
+      "build": 31,
       "channel": "STABLE",
-      "url": "https://fill-data.papermc.io/v1/objects/a49e498c4973edbd1aaac2ca72da72e06ad8d423842f6a9595fab60e33f07cab/folia-26.3-30.jar",
+      "url": "https://fill-data.papermc.io/v1/objects/c6c4db65d72cad13f3c6b3ebb994298c787db4b71e849ce44153876b349a086e/folia-26.3-31.jar",
       "server": {
         "filename": "mojang_26.3.jar",
         "url": "https://piston-data.mojang.com/v1/objects/33680f5f2ac32864d6d7cf5e56a705fdb3e05f4c/server.jar",
         "hash": "sha256-0FLxTXoXNzT7pVNxHltXAWLi8qMTJn7jGiG5daZ5vmQ="
       },
-      "hash": "sha256-pJ5JjElz7b0aqsLKctpy4GrY1COEL2qVlfq2DjPwfKs="
+      "hash": "sha256-xsTbZdcsrRPzxrPruZQpjHh9tLcehJzkQVOHazSaCG4="
     },
     "26.2": {
       "build": 7,
