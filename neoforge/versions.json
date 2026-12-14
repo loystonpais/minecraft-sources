@@ -1,6 +1,36 @@
 {
   "26.4": [
     {
+      "version": "26.4.0.31-beta",
+      "releaseTime": "2026-12-13T20:03:31.889730+00:00",
+      "recommended": false,
+      "sha256": "8c8d2695010b2f4434736573a1d5dc507bd5617219b9a069c587edc60d05fffb"
+    },
+    {
+      "version": "26.4.0.30-beta",
+      "releaseTime": "2026-12-13T18:49:21.462740+00:00",
+      "recommended": false,
+      "sha256": "43a5fe84b2a439f0bc8022ae9f6da80e839819ec3831fe2cf557ac432263b2dc"
+    },
+    {
+      "version": "26.4.0.28-beta",
+      "releaseTime": "2026-12-13T16:08:45.676054+00:00",
+      "recommended": false,
+      "sha256": "a2d89b6946caa3475141c58498f93dea9f421b88459192f8d48684343c261867"
+    },
+    {
+      "version": "26.4.0.27-beta",
+      "releaseTime": "2026-12-13T16:05:38.949934+00:00",
+      "recommended": false,
+      "sha256": "836fb917085fa58886c3e9f54f18d06964268d1bbc0c1ecd8b1033404e242aea"
+    },
+    {
+      "version": "26.4.0.26-beta",
+      "releaseTime": "2026-12-13T15:29:55.347436+00:00",
+      "recommended": false,
+      "sha256": "3d044f6b68015369b5393a1bdd70b1bedf45c17feb636882de4c636000b84692"
+    },
+    {
       "version": "26.4.0.25-beta",
       "releaseTime": "2026-12-12T21:20:12.128763+00:00",
       "recommended": false,
