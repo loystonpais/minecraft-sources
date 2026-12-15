@@ -1,6 +1,12 @@
 {
   "26.4": [
     {
+      "version": "67.0.5",
+      "releaseTime": "2026-12-14T18:24:46+00:00",
+      "recommended": false,
+      "sha256": "573e3adf184599bc559d186730e95f1321c15a2e0ab29a2248d2343b107eec23"
+    },
+    {
       "version": "67.0.4",
       "releaseTime": "2026-12-11T19:06:03+00:00",
       "recommended": false,
@@ -33,9 +39,15 @@
   ],
   "26.3": [
     {
+      "version": "66.1.12",
+      "releaseTime": "2026-12-14T18:30:00+00:00",
+      "recommended": true,
+      "sha256": "90870799e393eca490e341d62098e71de2c851ca271c7dabacff603b1854fe0a"
+    },
+    {
       "version": "66.1.11",
       "releaseTime": "2026-12-07T20:00:22+00:00",
-      "recommended": true,
+      "recommended": false,
       "sha256": "aa07165411fe40ee9e3978fc0fe678f821af619d7004b615f34fb38cc87513ae"
     },
     {
@@ -167,9 +179,15 @@
   ],
   "26.2": [
     {
+      "version": "65.1.9",
+      "releaseTime": "2026-12-14T18:46:13+00:00",
+      "recommended": true,
+      "sha256": "51c5cd9e37622b0e0461cc39498389fb830bcdf7abdcc17db6c140c56c826c7d"
+    },
+    {
       "version": "65.1.8",
       "releaseTime": "2026-12-12T23:55:41+00:00",
-      "recommended": true,
+      "recommended": false,
       "sha256": "c08dcf6abf4dc5263a653d5057b71fa2d67f88ed1f74c464d5909153c0a8140b"
     },
     {
@@ -283,6 +301,12 @@
   ],
   "26.1.2": [
     {
+      "version": "64.1.7",
+      "releaseTime": "2026-12-14T18:52:20+00:00",
+      "recommended": true,
+      "sha256": "5655a1a7e5ecb73d9cbe341561c77bfb299801926211c877529a51b71e8f4ead"
+    },
+    {
       "version": "64.1.6",
       "releaseTime": "2026-11-03T01:33:32+00:00",
       "recommended": false,
@@ -291,7 +315,7 @@
     {
       "version": "64.1.5",
       "releaseTime": "2026-10-15T02:24:29+00:00",
-      "recommended": true,
+      "recommended": false,
       "sha256": "5f7c201162f2cbb673ea0b51f935a3541fabfb506edfed223499d6da62e66715"
     },
     {
