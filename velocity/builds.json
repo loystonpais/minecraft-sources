@@ -175,11 +175,11 @@
     "sha256": "6622980619aead6af068aa92cc4d0b2078c1e1e58720d17afde213149397c9df"
   },
   "4.4.1-SNAPSHOT": {
-    "build": 2,
-    "time": "2026-12-15T16:32:55Z",
+    "build": 6,
+    "time": "2026-12-15T17:23:33Z",
     "channel": "BETA",
-    "url": "https://fill-data.papermc.io/v1/objects/c34b93bdc6be2d62a165a5b7b104a712a11db9e98d61bfc35c7a6cad60c54d8e/velocity-4.4.1-SNAPSHOT-2.jar",
-    "sha256": "c34b93bdc6be2d62a165a5b7b104a712a11db9e98d61bfc35c7a6cad60c54d8e"
+    "url": "https://fill-data.papermc.io/v1/objects/ca59c21b578557afbca87f66c4c2275416550d2ec46c86c33bdee51622bac6f1/velocity-4.4.1-SNAPSHOT-6.jar",
+    "sha256": "ca59c21b578557afbca87f66c4c2275416550d2ec46c86c33bdee51622bac6f1"
   },
   "4.4.0": {
     "build": 1,
@@ -187,5 +187,12 @@
     "channel": "STABLE",
     "url": "https://fill-data.papermc.io/v1/objects/4a0961a649e969fb900b34402d4433dc8dc6e76b17f3b0b8e6c6f984e421c7ea/velocity-4.4.0-1.jar",
     "sha256": "4a0961a649e969fb900b34402d4433dc8dc6e76b17f3b0b8e6c6f984e421c7ea"
+  },
+  "4.4.1": {
+    "build": 1,
+    "time": "2026-12-15T17:32:34Z",
+    "channel": "STABLE",
+    "url": "https://fill-data.papermc.io/v1/objects/b42e65870c967e066c4ec464fcebfa115658facb676e0cce6077116b094e0b78/velocity-4.4.1-1.jar",
+    "sha256": "b42e65870c967e066c4ec464fcebfa115658facb676e0cce6077116b094e0b78"
   }
 }
