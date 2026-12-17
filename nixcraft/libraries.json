@@ -8227,6 +8227,10 @@
     "url": "https://maven.fabricmc.net/net/fabricmc/intermediary/26.4.1-rc-2/intermediary-26.4.1-rc-2.jar",
     "hash": "sha256-LgDFJ/HLesmWpZqSzLRpeNKfs9oEqj1LUhycc37jy3Q="
   },
+  "net.fabricmc:intermediary:26.4.1-rc-4": {
+    "url": "https://maven.fabricmc.net/net/fabricmc/intermediary/26.4.1-rc-4/intermediary-26.4.1-rc-4.jar",
+    "hash": "sha256-LgDFJ/HLesmWpZqSzLRpeNKfs9oEqj1LUhycc37jy3Q="
+  },
   "org.quiltmc:hashed:24w05a": {
     "url": "https://maven.quiltmc.org/repository/release/org/quiltmc/hashed/24w05a/hashed-24w05a.jar",
     "hash": "sha256-9oZ6kyzWTM0XY+mzDKceyTxsHhLreul+/zUUzhhNTxo="
