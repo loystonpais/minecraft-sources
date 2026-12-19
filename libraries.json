@@ -11167,6 +11167,14 @@
     "url": "https://maven.quiltmc.org/repository/release/org/quiltmc/quilt-loader/0.31.0-beta.6/quilt-loader-0.31.0-beta.6.jar",
     "hash": "sha256-8Uv41exBvokvFhUm0rxQnvP37qQYTOAtBxuBj+Vqte4="
   },
+  "org.quiltmc:quilt-loader:0.31.0-beta.8": {
+    "url": "https://maven.quiltmc.org/repository/release/org/quiltmc/quilt-loader/0.31.0-beta.8/quilt-loader-0.31.0-beta.8.jar",
+    "hash": "sha256-/5MIkZnmKlDeZqza7gw5CHMPCg3Z6ioSBO9WDGkt36I="
+  },
+  "org.quiltmc:quilt-loader:0.31.0-beta.7": {
+    "url": "https://maven.quiltmc.org/repository/release/org/quiltmc/quilt-loader/0.31.0-beta.7/quilt-loader-0.31.0-beta.7.jar",
+    "hash": "sha256-Q5JnnaTun6wwVVzhRrXNgLuUXSnGwvBSlnDVYzNmXv4="
+  },
   "com.electronwill.night-config:core:3.6.0": {
     "url": "https://maven.minecraftforge.net/com/electronwill/night-config/core/3.6.0/core-3.6.0.jar",
     "hash": "sha1-BBLy7fDvbMkXirOHUa9OUH9BO+8="
@@ -12115,6 +12123,10 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/1.20.6-50.2.14/fmlcore-1.20.6-50.2.14.jar",
     "hash": "sha1-akQH4cqGG/1cJ27yS3s1o9ZK/7U="
   },
+  "net.minecraftforge:fmlcore:1.20.6-50.2.17": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/1.20.6-50.2.17/fmlcore-1.20.6-50.2.17.jar",
+    "hash": "sha1-OGneJmQkKZIqVg9GyWpMTLxL5Io="
+  },
   "net.minecraftforge:fmlcore:1.21-51.0.33": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/1.21-51.0.33/fmlcore-1.21-51.0.33.jar",
     "hash": "sha1-qtdufsQkBY7+tGcYTd1xrrDdYvg="
@@ -12126,6 +12138,10 @@
   "net.minecraftforge:fmlcore:1.21.1-52.1.20": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/1.21.1-52.1.20/fmlcore-1.21.1-52.1.20.jar",
     "hash": "sha1-BfMHuigIJJATPxhp4YGJaQNmD4E="
+  },
+  "net.minecraftforge:fmlcore:1.21.1-52.1.22": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/1.21.1-52.1.22/fmlcore-1.21.1-52.1.22.jar",
+    "hash": "sha1-ZQTR0l5HmJVfsRx20YI7S8mp+6A="
   },
   "net.minecraftforge:fmlcore:1.21.10-60.1.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/1.21.10-60.1.0/fmlcore-1.21.10-60.1.0.jar",
@@ -12141,6 +12157,10 @@
   },
   "net.minecraftforge:fmlcore:1.21.11-61.2.4": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/1.21.11-61.2.4/fmlcore-1.21.11-61.2.4.jar",
+    "hash": "sha1-ODoEhPY1dAirRFA7fC5lIxbKtNw="
+  },
+  "net.minecraftforge:fmlcore:1.21.11-61.2.6": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/1.21.11-61.2.6/fmlcore-1.21.11-61.2.6.jar",
     "hash": "sha1-ODoEhPY1dAirRFA7fC5lIxbKtNw="
   },
   "net.minecraftforge:fmlcore:1.21.3-53.1.0": {
@@ -12207,8 +12227,16 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/26.1.2-64.1.7/fmlcore-26.1.2-64.1.7.jar",
     "hash": "sha1-2DRLEhbLvNqbQkLkWinVcimr05U="
   },
+  "net.minecraftforge:fmlcore:26.1.2-64.1.8": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/26.1.2-64.1.8/fmlcore-26.1.2-64.1.8.jar",
+    "hash": "sha1-2DRLEhbLvNqbQkLkWinVcimr05U="
+  },
   "net.minecraftforge:fmlcore:26.2-65.1.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/26.2-65.1.0/fmlcore-26.2-65.1.0.jar",
+    "hash": "sha1-/XopFFdgB1ZC+gIRYtbLwRZd78M="
+  },
+  "net.minecraftforge:fmlcore:26.2-65.1.10": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/26.2-65.1.10/fmlcore-26.2-65.1.10.jar",
     "hash": "sha1-/XopFFdgB1ZC+gIRYtbLwRZd78M="
   },
   "net.minecraftforge:fmlcore:26.2-65.1.5": {
@@ -12242,6 +12270,10 @@
   "net.minecraftforge:fmlcore:26.3-66.1.12": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/26.3-66.1.12/fmlcore-26.3-66.1.12.jar",
     "hash": "sha1-XV0yGJlTuVj/FoM14lm68VlyGIw="
+  },
+  "net.minecraftforge:fmlcore:26.3-66.1.13": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/26.3-66.1.13/fmlcore-26.3-66.1.13.jar",
+    "hash": "sha1-yYAomeE7qPRuQ3fl5I/fpqy4fd8="
   },
   "net.minecraftforge:fmlcore:26.3-66.1.5": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/26.3-66.1.5/fmlcore-26.3-66.1.5.jar",
@@ -12279,9 +12311,17 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/26.4-67.0.7/fmlcore-26.4-67.0.7.jar",
     "hash": "sha1-BuhSGujcqP1m3Ikqft3Xav/JPF0="
   },
+  "net.minecraftforge:fmlcore:26.4-67.0.8": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/26.4-67.0.8/fmlcore-26.4-67.0.8.jar",
+    "hash": "sha1-STuXsomRNAPqxYsZIEJBX6MMFWQ="
+  },
   "net.minecraftforge:fmlcore:26.4.1-68.0.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/26.4.1-68.0.0/fmlcore-26.4.1-68.0.0.jar",
     "hash": "sha1-HyvqBI1/Sc3TBHMKsnKx3lM9Lqk="
+  },
+  "net.minecraftforge:fmlcore:26.4.1-68.0.1": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/26.4.1-68.0.1/fmlcore-26.4.1-68.0.1.jar",
+    "hash": "sha1-0OOmunCtEhwfFd5cSP773PCQsYA="
   },
   "net.minecraftforge:fmlearlydisplay:1.20.1-47.4.10": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/1.20.1-47.4.10/fmlearlydisplay-1.20.1-47.4.10.jar",
@@ -12315,6 +12355,10 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/1.20.6-50.2.14/fmlearlydisplay-1.20.6-50.2.14.jar",
     "hash": "sha1-Cu++sPD0UqfoCxQGLR1/6sylITw="
   },
+  "net.minecraftforge:fmlearlydisplay:1.20.6-50.2.17": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/1.20.6-50.2.17/fmlearlydisplay-1.20.6-50.2.17.jar",
+    "hash": "sha1-HjR7aoY4Jzka/qRgCv8HljkMd4I="
+  },
   "net.minecraftforge:fmlearlydisplay:1.21-51.0.33": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/1.21-51.0.33/fmlearlydisplay-1.21-51.0.33.jar",
     "hash": "sha1-ZoajwUIKpqyd1rEYaXJ5Ij8ZmZc="
@@ -12326,6 +12370,10 @@
   "net.minecraftforge:fmlearlydisplay:1.21.1-52.1.20": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/1.21.1-52.1.20/fmlearlydisplay-1.21.1-52.1.20.jar",
     "hash": "sha1-QANnCdLvDR0YqiECZrAMe+HaPiY="
+  },
+  "net.minecraftforge:fmlearlydisplay:1.21.1-52.1.22": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/1.21.1-52.1.22/fmlearlydisplay-1.21.1-52.1.22.jar",
+    "hash": "sha1-l33C7hIQO68ycv4497+epVJJ26k="
   },
   "net.minecraftforge:fmlearlydisplay:1.21.10-60.1.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/1.21.10-60.1.0/fmlearlydisplay-1.21.10-60.1.0.jar",
@@ -12341,6 +12389,10 @@
   },
   "net.minecraftforge:fmlearlydisplay:1.21.11-61.2.4": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/1.21.11-61.2.4/fmlearlydisplay-1.21.11-61.2.4.jar",
+    "hash": "sha1-49zus/9cmh4ngfOc9gKOKsOTc9A="
+  },
+  "net.minecraftforge:fmlearlydisplay:1.21.11-61.2.6": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/1.21.11-61.2.6/fmlearlydisplay-1.21.11-61.2.6.jar",
     "hash": "sha1-49zus/9cmh4ngfOc9gKOKsOTc9A="
   },
   "net.minecraftforge:fmlearlydisplay:1.21.3-53.1.0": {
@@ -12407,8 +12459,16 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/26.1.2-64.1.7/fmlearlydisplay-26.1.2-64.1.7.jar",
     "hash": "sha1-IEiG4S97+rutEEOPO1aDoSfXb8k="
   },
+  "net.minecraftforge:fmlearlydisplay:26.1.2-64.1.8": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/26.1.2-64.1.8/fmlearlydisplay-26.1.2-64.1.8.jar",
+    "hash": "sha1-IEiG4S97+rutEEOPO1aDoSfXb8k="
+  },
   "net.minecraftforge:fmlearlydisplay:26.2-65.1.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/26.2-65.1.0/fmlearlydisplay-26.2-65.1.0.jar",
+    "hash": "sha1-YjhPaSTlSWhvW6t1R5c8pe2uQhE="
+  },
+  "net.minecraftforge:fmlearlydisplay:26.2-65.1.10": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/26.2-65.1.10/fmlearlydisplay-26.2-65.1.10.jar",
     "hash": "sha1-YjhPaSTlSWhvW6t1R5c8pe2uQhE="
   },
   "net.minecraftforge:fmlearlydisplay:26.2-65.1.5": {
@@ -12442,6 +12502,10 @@
   "net.minecraftforge:fmlearlydisplay:26.3-66.1.12": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/26.3-66.1.12/fmlearlydisplay-26.3-66.1.12.jar",
     "hash": "sha1-VkxlVQpI0IY7QZ/nhccOcLif98Q="
+  },
+  "net.minecraftforge:fmlearlydisplay:26.3-66.1.13": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/26.3-66.1.13/fmlearlydisplay-26.3-66.1.13.jar",
+    "hash": "sha1-yRh3F0643jXOaWqsI8FgEna9X74="
   },
   "net.minecraftforge:fmlearlydisplay:26.3-66.1.5": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/26.3-66.1.5/fmlearlydisplay-26.3-66.1.5.jar",
@@ -12479,9 +12543,17 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/26.4-67.0.7/fmlearlydisplay-26.4-67.0.7.jar",
     "hash": "sha1-z3MsFNAhtTDPjHKUG2ZbdBco0ZU="
   },
+  "net.minecraftforge:fmlearlydisplay:26.4-67.0.8": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/26.4-67.0.8/fmlearlydisplay-26.4-67.0.8.jar",
+    "hash": "sha1-1fdjK8POqkfG70U0fritUET9hDE="
+  },
   "net.minecraftforge:fmlearlydisplay:26.4.1-68.0.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/26.4.1-68.0.0/fmlearlydisplay-26.4.1-68.0.0.jar",
     "hash": "sha1-EvA88GmE87f7EZg+0fw3otQJgZI="
+  },
+  "net.minecraftforge:fmlearlydisplay:26.4.1-68.0.1": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/26.4.1-68.0.1/fmlearlydisplay-26.4.1-68.0.1.jar",
+    "hash": "sha1-uLa4eDjzjNLiQVdKt+F2Fi3adU0="
   },
   "net.minecraftforge:fmlloader:1.17.1-37.1.1": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/1.17.1-37.1.1/fmlloader-1.17.1-37.1.1.jar",
@@ -12555,6 +12627,10 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/1.20.6-50.2.14/fmlloader-1.20.6-50.2.14.jar",
     "hash": "sha1-Atan09RG5znyWWVlsq6U798seSM="
   },
+  "net.minecraftforge:fmlloader:1.20.6-50.2.17": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/1.20.6-50.2.17/fmlloader-1.20.6-50.2.17.jar",
+    "hash": "sha1-GFGeuM//SZqu+UQiFI2Tz5Q+81s="
+  },
   "net.minecraftforge:fmlloader:1.21-51.0.33": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/1.21-51.0.33/fmlloader-1.21-51.0.33.jar",
     "hash": "sha1-jhiRK7nlnQIiomvQtpvmeqilKsY="
@@ -12566,6 +12642,10 @@
   "net.minecraftforge:fmlloader:1.21.1-52.1.20": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/1.21.1-52.1.20/fmlloader-1.21.1-52.1.20.jar",
     "hash": "sha1-H1M0DG0MQ+OsuTeednoQTwbLfmQ="
+  },
+  "net.minecraftforge:fmlloader:1.21.1-52.1.22": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/1.21.1-52.1.22/fmlloader-1.21.1-52.1.22.jar",
+    "hash": "sha1-8d0vzP9QNAUHkMSZAV9veKZQTKg="
   },
   "net.minecraftforge:fmlloader:1.21.10-60.1.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/1.21.10-60.1.0/fmlloader-1.21.10-60.1.0.jar",
@@ -12582,6 +12662,10 @@
   "net.minecraftforge:fmlloader:1.21.11-61.2.4": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/1.21.11-61.2.4/fmlloader-1.21.11-61.2.4.jar",
     "hash": "sha1-B9bsPWuU/6SU6+g6TTF3iMAmqPc="
+  },
+  "net.minecraftforge:fmlloader:1.21.11-61.2.6": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/1.21.11-61.2.6/fmlloader-1.21.11-61.2.6.jar",
+    "hash": "sha1-Jjntg00ioxILq02tLytOKSM4V0I="
   },
   "net.minecraftforge:fmlloader:1.21.3-53.1.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/1.21.3-53.1.0/fmlloader-1.21.3-53.1.0.jar",
@@ -12647,9 +12731,17 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/26.1.2-64.1.7/fmlloader-26.1.2-64.1.7.jar",
     "hash": "sha1-04fYtvz24j0KMYyYPJoES3cW9mA="
   },
+  "net.minecraftforge:fmlloader:26.1.2-64.1.8": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/26.1.2-64.1.8/fmlloader-26.1.2-64.1.8.jar",
+    "hash": "sha1-6MHsVKO7D0uoz64DjRgxlQHvgOU="
+  },
   "net.minecraftforge:fmlloader:26.2-65.1.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/26.2-65.1.0/fmlloader-26.2-65.1.0.jar",
     "hash": "sha1-cam9tnKGAeDB3+ss9X4Xytlq53A="
+  },
+  "net.minecraftforge:fmlloader:26.2-65.1.10": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/26.2-65.1.10/fmlloader-26.2-65.1.10.jar",
+    "hash": "sha1-2DOLwgBRf4CykSPDdPMwXyGQSjs="
   },
   "net.minecraftforge:fmlloader:26.2-65.1.5": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/26.2-65.1.5/fmlloader-26.2-65.1.5.jar",
@@ -12682,6 +12774,10 @@
   "net.minecraftforge:fmlloader:26.3-66.1.12": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/26.3-66.1.12/fmlloader-26.3-66.1.12.jar",
     "hash": "sha1-bedbZ7nbJA9agQ51QHUArmsuME8="
+  },
+  "net.minecraftforge:fmlloader:26.3-66.1.13": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/26.3-66.1.13/fmlloader-26.3-66.1.13.jar",
+    "hash": "sha1-qLvE2DiuUUTpom+V9aOk8V55Cew="
   },
   "net.minecraftforge:fmlloader:26.3-66.1.5": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/26.3-66.1.5/fmlloader-26.3-66.1.5.jar",
@@ -12719,9 +12815,17 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/26.4-67.0.7/fmlloader-26.4-67.0.7.jar",
     "hash": "sha1-2ORO+rtdW+49iXiONJklF0xiLtw="
   },
+  "net.minecraftforge:fmlloader:26.4-67.0.8": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/26.4-67.0.8/fmlloader-26.4-67.0.8.jar",
+    "hash": "sha1-T/zPEkUlOL/NoWYQxut0fw2acQY="
+  },
   "net.minecraftforge:fmlloader:26.4.1-68.0.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/26.4.1-68.0.0/fmlloader-26.4.1-68.0.0.jar",
     "hash": "sha1-RjydYxmyY8zV+ECPL9Z07fvMC40="
+  },
+  "net.minecraftforge:fmlloader:26.4.1-68.0.1": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/26.4.1-68.0.1/fmlloader-26.4.1-68.0.1.jar",
+    "hash": "sha1-F1Lc/qawAvFdH4eoqI0VQz0vvQY="
   },
   "net.minecraftforge:forge-transformers:1.21.10-60.1.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge-transformers/1.21.10-60.1.0/forge-transformers-1.21.10-60.1.0.jar",
@@ -12738,6 +12842,10 @@
   "net.minecraftforge:forge-transformers:1.21.11-61.2.4": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge-transformers/1.21.11-61.2.4/forge-transformers-1.21.11-61.2.4.jar",
     "hash": "sha1-v4eN3oDtHP1/KZfaqW51wQtDBy4="
+  },
+  "net.minecraftforge:forge-transformers:1.21.11-61.2.6": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge-transformers/1.21.11-61.2.6/forge-transformers-1.21.11-61.2.6.jar",
+    "hash": "sha1-yP+l57JUe0s6ytt8MB2zCvL9iC8="
   },
   "net.minecraftforge:forge-transformers:1.21.8-58.1.26": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge-transformers/1.21.8-58.1.26/forge-transformers-1.21.8-58.1.26.jar",
@@ -12767,9 +12875,17 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge-transformers/26.1.2-64.1.7/forge-transformers-26.1.2-64.1.7.jar",
     "hash": "sha1-S1BxJuqQxF6MCYsyOBb4/CqgrMA="
   },
+  "net.minecraftforge:forge-transformers:26.1.2-64.1.8": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge-transformers/26.1.2-64.1.8/forge-transformers-26.1.2-64.1.8.jar",
+    "hash": "sha1-qdoWaaSrCx2oYOo19ZTVt8+q1FI="
+  },
   "net.minecraftforge:forge-transformers:26.2-65.1.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge-transformers/26.2-65.1.0/forge-transformers-26.2-65.1.0.jar",
     "hash": "sha1-C3NyLmFBpMC41Ww2QHUV3+AtJNI="
+  },
+  "net.minecraftforge:forge-transformers:26.2-65.1.10": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge-transformers/26.2-65.1.10/forge-transformers-26.2-65.1.10.jar",
+    "hash": "sha1-yEvItG5kkHvxhG3xcXs6RV/o7+U="
   },
   "net.minecraftforge:forge-transformers:26.2-65.1.5": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge-transformers/26.2-65.1.5/forge-transformers-26.2-65.1.5.jar",
@@ -12802,6 +12918,10 @@
   "net.minecraftforge:forge-transformers:26.3-66.1.12": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge-transformers/26.3-66.1.12/forge-transformers-26.3-66.1.12.jar",
     "hash": "sha1-xHNkrjHu3xKEb01Zv202i3P/Fuw="
+  },
+  "net.minecraftforge:forge-transformers:26.3-66.1.13": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge-transformers/26.3-66.1.13/forge-transformers-26.3-66.1.13.jar",
+    "hash": "sha1-K3um1FQCD9fQMZ3ORH1lmeJdUGQ="
   },
   "net.minecraftforge:forge-transformers:26.3-66.1.5": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge-transformers/26.3-66.1.5/forge-transformers-26.3-66.1.5.jar",
@@ -12839,9 +12959,17 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge-transformers/26.4-67.0.7/forge-transformers-26.4-67.0.7.jar",
     "hash": "sha1-DBvgIbvXcI2E0TUbrg9ssRLDOUI="
   },
+  "net.minecraftforge:forge-transformers:26.4-67.0.8": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge-transformers/26.4-67.0.8/forge-transformers-26.4-67.0.8.jar",
+    "hash": "sha1-dNt5z4qikea9N3Vfj+qy2OK9lYM="
+  },
   "net.minecraftforge:forge-transformers:26.4.1-68.0.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge-transformers/26.4.1-68.0.0/forge-transformers-26.4.1-68.0.0.jar",
     "hash": "sha1-tFotMg2fh0UmLyIH72GzeR3faMY="
+  },
+  "net.minecraftforge:forge-transformers:26.4.1-68.0.1": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge-transformers/26.4.1-68.0.1/forge-transformers-26.4.1-68.0.1.jar",
+    "hash": "sha1-CgwbiicatulPnH/wtmGqJIdDw/c="
   },
   "net.minecraftforge:forge:1.10-12.18.0.2000-1.10.0:universal": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.10-12.18.0.2000-1.10.0/forge-1.10-12.18.0.2000-1.10.0-universal.jar",
@@ -13179,6 +13307,18 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.6-50.2.14/forge-1.20.6-50.2.14-universal.jar",
     "hash": "sha1-oJdsUAZEIED6zfNKD2MfyY9lxqI="
   },
+  "net.minecraftforge:forge:1.20.6-50.2.17:installer": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.6-50.2.17/forge-1.20.6-50.2.17-installer.jar",
+    "hash": "sha1-CGrkt4KNHAhoGdMSXMsamKuhi8U="
+  },
+  "net.minecraftforge:forge:1.20.6-50.2.17:shim": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.6-50.2.17/forge-1.20.6-50.2.17-shim.jar",
+    "hash": "sha1-NaXuXAMtK1A4kPyvBYF0qCv6bAY="
+  },
+  "net.minecraftforge:forge:1.20.6-50.2.17:universal": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.6-50.2.17/forge-1.20.6-50.2.17-universal.jar",
+    "hash": "sha1-BT7MRymafVqos54HaWu+7/QR/Fo="
+  },
   "net.minecraftforge:forge:1.21-51.0.33:installer": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21-51.0.33/forge-1.21-51.0.33-installer.jar",
     "hash": "sha1-Ukmzw8o9miy4qNMh4+72fKZK+F8="
@@ -13214,6 +13354,18 @@
   "net.minecraftforge:forge:1.21.1-52.1.20:universal": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21.1-52.1.20/forge-1.21.1-52.1.20-universal.jar",
     "hash": "sha1-qxvlZou95iFnmcGjfuSIA97bu8Q="
+  },
+  "net.minecraftforge:forge:1.21.1-52.1.22:installer": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21.1-52.1.22/forge-1.21.1-52.1.22-installer.jar",
+    "hash": "sha1-d0fhexnS7DUktcR8ELo+hwM3d3M="
+  },
+  "net.minecraftforge:forge:1.21.1-52.1.22:shim": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21.1-52.1.22/forge-1.21.1-52.1.22-shim.jar",
+    "hash": "sha1-Vd+USmIUBZD+gJJhsnawVvaamyQ="
+  },
+  "net.minecraftforge:forge:1.21.1-52.1.22:universal": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21.1-52.1.22/forge-1.21.1-52.1.22-universal.jar",
+    "hash": "sha1-EOPmoEl6VXOUGG6ZZSSuUsr/3E8="
   },
   "net.minecraftforge:forge:1.21.10-60.1.0:installer": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21.10-60.1.0/forge-1.21.10-60.1.0-installer.jar",
@@ -13262,6 +13414,18 @@
   "net.minecraftforge:forge:1.21.11-61.2.4:universal": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21.11-61.2.4/forge-1.21.11-61.2.4-universal.jar",
     "hash": "sha1-00b8g41TJ25agwkV/Chy/qlDe8Q="
+  },
+  "net.minecraftforge:forge:1.21.11-61.2.6:installer": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21.11-61.2.6/forge-1.21.11-61.2.6-installer.jar",
+    "hash": "sha1-+2Tt2ia0u1i20qrFyHTCP3jbF+M="
+  },
+  "net.minecraftforge:forge:1.21.11-61.2.6:shim": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21.11-61.2.6/forge-1.21.11-61.2.6-shim.jar",
+    "hash": "sha1-GY2X4H58epRMs/Ox+aIC0UqBg1c="
+  },
+  "net.minecraftforge:forge:1.21.11-61.2.6:universal": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21.11-61.2.6/forge-1.21.11-61.2.6-universal.jar",
+    "hash": "sha1-hnmuhu7jZNxE8EVkEwVHqzyN550="
   },
   "net.minecraftforge:forge:1.21.3-53.1.0:installer": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21.3-53.1.0/forge-1.21.3-53.1.0-installer.jar",
@@ -13503,6 +13667,18 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.1.2-64.1.7/forge-26.1.2-64.1.7-universal.jar",
     "hash": "sha1-tpYwFhvU0VkCyQIo4jrHDlSJ9LU="
   },
+  "net.minecraftforge:forge:26.1.2-64.1.8:installer": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.1.2-64.1.8/forge-26.1.2-64.1.8-installer.jar",
+    "hash": "sha1-IvMk7aPAJS/DIuwcBO4VKmcFzL4="
+  },
+  "net.minecraftforge:forge:26.1.2-64.1.8:shim": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.1.2-64.1.8/forge-26.1.2-64.1.8-shim.jar",
+    "hash": "sha1-WRGHXm6pCzZXVIy+K8g/rNwiK6w="
+  },
+  "net.minecraftforge:forge:26.1.2-64.1.8:universal": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.1.2-64.1.8/forge-26.1.2-64.1.8-universal.jar",
+    "hash": "sha1-28/5Zwz0fq1w5LMlaVGU9G6Yubc="
+  },
   "net.minecraftforge:forge:26.2-65.1.0:installer": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.2-65.1.0/forge-26.2-65.1.0-installer.jar",
     "hash": "sha1-KZT+jwIZMK+hbjucieEIkY1mgwU="
@@ -13514,6 +13690,18 @@
   "net.minecraftforge:forge:26.2-65.1.0:universal": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.2-65.1.0/forge-26.2-65.1.0-universal.jar",
     "hash": "sha1-3YK8DoCVZqRyZygCmsw3QGaJJ4s="
+  },
+  "net.minecraftforge:forge:26.2-65.1.10:installer": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.2-65.1.10/forge-26.2-65.1.10-installer.jar",
+    "hash": "sha1-wsyWbuAxoTXWaBWm281XrBYg/N8="
+  },
+  "net.minecraftforge:forge:26.2-65.1.10:shim": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.2-65.1.10/forge-26.2-65.1.10-shim.jar",
+    "hash": "sha1-6Wd9lmtsVJmaAR1fh3zt0oZSVAQ="
+  },
+  "net.minecraftforge:forge:26.2-65.1.10:universal": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.2-65.1.10/forge-26.2-65.1.10-universal.jar",
+    "hash": "sha1-xFdrQRZcfTbIn2cxCoV+YFACljA="
   },
   "net.minecraftforge:forge:26.2-65.1.5:installer": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.2-65.1.5/forge-26.2-65.1.5-installer.jar",
@@ -13610,6 +13798,18 @@
   "net.minecraftforge:forge:26.3-66.1.12:universal": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.3-66.1.12/forge-26.3-66.1.12-universal.jar",
     "hash": "sha1-8JZ3dbLszU0OYPHquHolQbWA060="
+  },
+  "net.minecraftforge:forge:26.3-66.1.13:installer": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.3-66.1.13/forge-26.3-66.1.13-installer.jar",
+    "hash": "sha1-w4gSEAKrvO9WA/9QXymK8ECC5IQ="
+  },
+  "net.minecraftforge:forge:26.3-66.1.13:shim": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.3-66.1.13/forge-26.3-66.1.13-shim.jar",
+    "hash": "sha1-h6dZjGCUij8nqznAj95bmuSwxTA="
+  },
+  "net.minecraftforge:forge:26.3-66.1.13:universal": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.3-66.1.13/forge-26.3-66.1.13-universal.jar",
+    "hash": "sha1-MC4XObVs4/5oLqh4ZI4wBcYiA4s="
   },
   "net.minecraftforge:forge:26.3-66.1.5:installer": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.3-66.1.5/forge-26.3-66.1.5-installer.jar",
@@ -13719,6 +13919,18 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4-67.0.7/forge-26.4-67.0.7-universal.jar",
     "hash": "sha1-LEEm3vRHMMkFcmqqcICdGDooOgU="
   },
+  "net.minecraftforge:forge:26.4-67.0.8:installer": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4-67.0.8/forge-26.4-67.0.8-installer.jar",
+    "hash": "sha1-opSXimJ9pi1byTnsJMiUPHEAPKI="
+  },
+  "net.minecraftforge:forge:26.4-67.0.8:shim": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4-67.0.8/forge-26.4-67.0.8-shim.jar",
+    "hash": "sha1-0CvH8O7U11rS7mFLOTxh5ZoFfWk="
+  },
+  "net.minecraftforge:forge:26.4-67.0.8:universal": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4-67.0.8/forge-26.4-67.0.8-universal.jar",
+    "hash": "sha1-IkU0ptC+brI9RcWWOyq7SAZJ3EY="
+  },
   "net.minecraftforge:forge:26.4.1-68.0.0:installer": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4.1-68.0.0/forge-26.4.1-68.0.0-installer.jar",
     "hash": "sha1-okoTnJ9S9e+HMEM0X4Qz1U6z3oA="
@@ -13730,6 +13942,18 @@
   "net.minecraftforge:forge:26.4.1-68.0.0:universal": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4.1-68.0.0/forge-26.4.1-68.0.0-universal.jar",
     "hash": "sha1-wM8dW2e890aYfO+zF2cb0qfSdwc="
+  },
+  "net.minecraftforge:forge:26.4.1-68.0.1:installer": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4.1-68.0.1/forge-26.4.1-68.0.1-installer.jar",
+    "hash": "sha1-Rzh2xj8g05NxOvNwkDYunzpDjis="
+  },
+  "net.minecraftforge:forge:26.4.1-68.0.1:shim": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4.1-68.0.1/forge-26.4.1-68.0.1-shim.jar",
+    "hash": "sha1-2DlrXClJ9cTgBdibM9e7VWtxCLk="
+  },
+  "net.minecraftforge:forge:26.4.1-68.0.1:universal": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4.1-68.0.1/forge-26.4.1-68.0.1-universal.jar",
+    "hash": "sha1-wi0E09V1yPpdgaZbE+UoxCVu4B4="
   },
   "net.minecraftforge:forgespi:0.13.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forgespi/0.13.0/forgespi-0.13.0.jar",
@@ -13935,6 +14159,10 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/1.20.6-50.2.14/javafmllanguage-1.20.6-50.2.14.jar",
     "hash": "sha1-EVNkN0de6jnl82u8ewR/6XGzsns="
   },
+  "net.minecraftforge:javafmllanguage:1.20.6-50.2.17": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/1.20.6-50.2.17/javafmllanguage-1.20.6-50.2.17.jar",
+    "hash": "sha1-Hn4OwgO4MVeJWwdYPXuECQ+239g="
+  },
   "net.minecraftforge:javafmllanguage:1.21-51.0.33": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/1.21-51.0.33/javafmllanguage-1.21-51.0.33.jar",
     "hash": "sha1-sOoA/xpcGlKhLGRSib7f2E1qiU8="
@@ -13946,6 +14174,10 @@
   "net.minecraftforge:javafmllanguage:1.21.1-52.1.20": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/1.21.1-52.1.20/javafmllanguage-1.21.1-52.1.20.jar",
     "hash": "sha1-2R1XBYYrt8YmSCf7WiqRMJ/r0xs="
+  },
+  "net.minecraftforge:javafmllanguage:1.21.1-52.1.22": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/1.21.1-52.1.22/javafmllanguage-1.21.1-52.1.22.jar",
+    "hash": "sha1-N3Ux4YUeHx3pug92k29CbgAJomI="
   },
   "net.minecraftforge:javafmllanguage:1.21.10-60.1.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/1.21.10-60.1.0/javafmllanguage-1.21.10-60.1.0.jar",
@@ -13962,6 +14194,10 @@
   "net.minecraftforge:javafmllanguage:1.21.11-61.2.4": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/1.21.11-61.2.4/javafmllanguage-1.21.11-61.2.4.jar",
     "hash": "sha1-os/r84QH2nrJ56aOZyInxDrA7+8="
+  },
+  "net.minecraftforge:javafmllanguage:1.21.11-61.2.6": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/1.21.11-61.2.6/javafmllanguage-1.21.11-61.2.6.jar",
+    "hash": "sha1-TSfwm0gPbJ688uRlnjDd1YR/QHg="
   },
   "net.minecraftforge:javafmllanguage:1.21.3-53.1.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/1.21.3-53.1.0/javafmllanguage-1.21.3-53.1.0.jar",
@@ -14027,9 +14263,17 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/26.1.2-64.1.7/javafmllanguage-26.1.2-64.1.7.jar",
     "hash": "sha1-KyN/QrTWooJD9NmRUtvTE5PQqsI="
   },
+  "net.minecraftforge:javafmllanguage:26.1.2-64.1.8": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/26.1.2-64.1.8/javafmllanguage-26.1.2-64.1.8.jar",
+    "hash": "sha1-TqK1eHFoCrGncn6C7tJ9mJkMKg8="
+  },
   "net.minecraftforge:javafmllanguage:26.2-65.1.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/26.2-65.1.0/javafmllanguage-26.2-65.1.0.jar",
     "hash": "sha1-K5XfLnQSPmWwezkVGtkvn4/66Y8="
+  },
+  "net.minecraftforge:javafmllanguage:26.2-65.1.10": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/26.2-65.1.10/javafmllanguage-26.2-65.1.10.jar",
+    "hash": "sha1-RAtidV6aAN0SRQOsekyNJzEzkcI="
   },
   "net.minecraftforge:javafmllanguage:26.2-65.1.5": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/26.2-65.1.5/javafmllanguage-26.2-65.1.5.jar",
@@ -14062,6 +14306,10 @@
   "net.minecraftforge:javafmllanguage:26.3-66.1.12": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/26.3-66.1.12/javafmllanguage-26.3-66.1.12.jar",
     "hash": "sha1-bKZl+6lGDPd53KRuXWSbVrny5Ls="
+  },
+  "net.minecraftforge:javafmllanguage:26.3-66.1.13": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/26.3-66.1.13/javafmllanguage-26.3-66.1.13.jar",
+    "hash": "sha1-q04t29mYs/n2xsIMEoSCnWPd77I="
   },
   "net.minecraftforge:javafmllanguage:26.3-66.1.5": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/26.3-66.1.5/javafmllanguage-26.3-66.1.5.jar",
@@ -14099,9 +14347,17 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/26.4-67.0.7/javafmllanguage-26.4-67.0.7.jar",
     "hash": "sha1-wg24XAupRQ7ozTj/GyK+bEvCmpg="
   },
+  "net.minecraftforge:javafmllanguage:26.4-67.0.8": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/26.4-67.0.8/javafmllanguage-26.4-67.0.8.jar",
+    "hash": "sha1-vdGt/TCFnUlE+rqN7LC3IeHMs2g="
+  },
   "net.minecraftforge:javafmllanguage:26.4.1-68.0.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/26.4.1-68.0.0/javafmllanguage-26.4.1-68.0.0.jar",
     "hash": "sha1-k6ND0o3i/Vmue2S1sKkuV7GlDDM="
+  },
+  "net.minecraftforge:javafmllanguage:26.4.1-68.0.1": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/26.4.1-68.0.1/javafmllanguage-26.4.1-68.0.1.jar",
+    "hash": "sha1-l7EOp5yP5ZvxU97arxgQ5mLuS4g="
   },
   "net.minecraftforge:lowcodelanguage:1.18.2-40.3.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/1.18.2-40.3.0/lowcodelanguage-1.18.2-40.3.0.jar",
@@ -14163,6 +14419,10 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/1.20.6-50.2.14/lowcodelanguage-1.20.6-50.2.14.jar",
     "hash": "sha1-cqyBh0HxjK37qCDM1P52qeKzjtY="
   },
+  "net.minecraftforge:lowcodelanguage:1.20.6-50.2.17": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/1.20.6-50.2.17/lowcodelanguage-1.20.6-50.2.17.jar",
+    "hash": "sha1-QGs1Z9zWfsPZLNw1v0pefjvAklE="
+  },
   "net.minecraftforge:lowcodelanguage:1.21-51.0.33": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/1.21-51.0.33/lowcodelanguage-1.21-51.0.33.jar",
     "hash": "sha1-4PdSA0qWiFYEmJalNTeWzCvxix8="
@@ -14174,6 +14434,10 @@
   "net.minecraftforge:lowcodelanguage:1.21.1-52.1.20": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/1.21.1-52.1.20/lowcodelanguage-1.21.1-52.1.20.jar",
     "hash": "sha1-3zv8YhBu99dw1N0hZDdJa+RdnNs="
+  },
+  "net.minecraftforge:lowcodelanguage:1.21.1-52.1.22": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/1.21.1-52.1.22/lowcodelanguage-1.21.1-52.1.22.jar",
+    "hash": "sha1-eKolofKWc73P0xIGFtoDywJOmi4="
   },
   "net.minecraftforge:lowcodelanguage:1.21.10-60.1.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/1.21.10-60.1.0/lowcodelanguage-1.21.10-60.1.0.jar",
@@ -14189,6 +14453,10 @@
   },
   "net.minecraftforge:lowcodelanguage:1.21.11-61.2.4": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/1.21.11-61.2.4/lowcodelanguage-1.21.11-61.2.4.jar",
+    "hash": "sha1-X1/+tRC4ZWapSd58iLg1271LJNk="
+  },
+  "net.minecraftforge:lowcodelanguage:1.21.11-61.2.6": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/1.21.11-61.2.6/lowcodelanguage-1.21.11-61.2.6.jar",
     "hash": "sha1-X1/+tRC4ZWapSd58iLg1271LJNk="
   },
   "net.minecraftforge:lowcodelanguage:1.21.3-53.1.0": {
@@ -14255,8 +14523,16 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/26.1.2-64.1.7/lowcodelanguage-26.1.2-64.1.7.jar",
     "hash": "sha1-oL43J8MqP1ECjmByd9ccvPNZIJA="
   },
+  "net.minecraftforge:lowcodelanguage:26.1.2-64.1.8": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/26.1.2-64.1.8/lowcodelanguage-26.1.2-64.1.8.jar",
+    "hash": "sha1-oL43J8MqP1ECjmByd9ccvPNZIJA="
+  },
   "net.minecraftforge:lowcodelanguage:26.2-65.1.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/26.2-65.1.0/lowcodelanguage-26.2-65.1.0.jar",
+    "hash": "sha1-GeMzulairqLOTVoxwXwAZe4TcYI="
+  },
+  "net.minecraftforge:lowcodelanguage:26.2-65.1.10": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/26.2-65.1.10/lowcodelanguage-26.2-65.1.10.jar",
     "hash": "sha1-GeMzulairqLOTVoxwXwAZe4TcYI="
   },
   "net.minecraftforge:lowcodelanguage:26.2-65.1.5": {
@@ -14290,6 +14566,10 @@
   "net.minecraftforge:lowcodelanguage:26.3-66.1.12": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/26.3-66.1.12/lowcodelanguage-26.3-66.1.12.jar",
     "hash": "sha1-KCg5g050bXDrcHQk7S3hZOMAA2Q="
+  },
+  "net.minecraftforge:lowcodelanguage:26.3-66.1.13": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/26.3-66.1.13/lowcodelanguage-26.3-66.1.13.jar",
+    "hash": "sha1-dvO5bb75UEHjQgS1/FBBcR8CB1c="
   },
   "net.minecraftforge:lowcodelanguage:26.3-66.1.5": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/26.3-66.1.5/lowcodelanguage-26.3-66.1.5.jar",
@@ -14327,9 +14607,17 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/26.4-67.0.7/lowcodelanguage-26.4-67.0.7.jar",
     "hash": "sha1-csIjGhpt9c0S8HiABT7OpcK/0A8="
   },
+  "net.minecraftforge:lowcodelanguage:26.4-67.0.8": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/26.4-67.0.8/lowcodelanguage-26.4-67.0.8.jar",
+    "hash": "sha1-3VtCwYczyPujJZJGqctqx+Oh/NI="
+  },
   "net.minecraftforge:lowcodelanguage:26.4.1-68.0.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/26.4.1-68.0.0/lowcodelanguage-26.4.1-68.0.0.jar",
     "hash": "sha1-fd8LKiJ6hF3oLcqo8g9BltA2YAE="
+  },
+  "net.minecraftforge:lowcodelanguage:26.4.1-68.0.1": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/26.4.1-68.0.1/lowcodelanguage-26.4.1-68.0.1.jar",
+    "hash": "sha1-sw+M3IAVhUgYSXuJ/AJPFbfLfEE="
   },
   "net.minecraftforge:mclanguage:1.17.1-37.1.1": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/mclanguage/1.17.1-37.1.1/mclanguage-1.17.1-37.1.1.jar",
@@ -14403,6 +14691,10 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/mclanguage/1.20.6-50.2.14/mclanguage-1.20.6-50.2.14.jar",
     "hash": "sha1-kHiN4fkDAloaErZbnTZtbZnnR0Q="
   },
+  "net.minecraftforge:mclanguage:1.20.6-50.2.17": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/mclanguage/1.20.6-50.2.17/mclanguage-1.20.6-50.2.17.jar",
+    "hash": "sha1-RwP/8BANeOdVhSF8NzhQ/OTAuHk="
+  },
   "net.minecraftforge:mclanguage:1.21-51.0.33": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/mclanguage/1.21-51.0.33/mclanguage-1.21-51.0.33.jar",
     "hash": "sha1-sWeg6wBGQyqt4eYS71BkbNVUZ/Q="
@@ -14414,6 +14706,10 @@
   "net.minecraftforge:mclanguage:1.21.1-52.1.20": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/mclanguage/1.21.1-52.1.20/mclanguage-1.21.1-52.1.20.jar",
     "hash": "sha1-3xbOtdp1y5v/+f6Vsv58yhm3zK0="
+  },
+  "net.minecraftforge:mclanguage:1.21.1-52.1.22": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/mclanguage/1.21.1-52.1.22/mclanguage-1.21.1-52.1.22.jar",
+    "hash": "sha1-zAdZUf4ZbZq2bkDmhPSzp4SIVzo="
   },
   "net.minecraftforge:mclanguage:1.21.10-60.1.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/mclanguage/1.21.10-60.1.0/mclanguage-1.21.10-60.1.0.jar",
@@ -14429,6 +14725,10 @@
   },
   "net.minecraftforge:mclanguage:1.21.11-61.2.4": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/mclanguage/1.21.11-61.2.4/mclanguage-1.21.11-61.2.4.jar",
+    "hash": "sha1-3Ja1C++E+Dtc22jxTBzZDd6c4ng="
+  },
+  "net.minecraftforge:mclanguage:1.21.11-61.2.6": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/mclanguage/1.21.11-61.2.6/mclanguage-1.21.11-61.2.6.jar",
     "hash": "sha1-3Ja1C++E+Dtc22jxTBzZDd6c4ng="
   },
   "net.minecraftforge:mclanguage:1.21.3-53.1.0": {
@@ -14495,8 +14795,16 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/mclanguage/26.1.2-64.1.7/mclanguage-26.1.2-64.1.7.jar",
     "hash": "sha1-CMNWBIJB1Q2RVCAkzehLqLUd1x0="
   },
+  "net.minecraftforge:mclanguage:26.1.2-64.1.8": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/mclanguage/26.1.2-64.1.8/mclanguage-26.1.2-64.1.8.jar",
+    "hash": "sha1-CMNWBIJB1Q2RVCAkzehLqLUd1x0="
+  },
   "net.minecraftforge:mclanguage:26.2-65.1.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/mclanguage/26.2-65.1.0/mclanguage-26.2-65.1.0.jar",
+    "hash": "sha1-CMNWBIJB1Q2RVCAkzehLqLUd1x0="
+  },
+  "net.minecraftforge:mclanguage:26.2-65.1.10": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/mclanguage/26.2-65.1.10/mclanguage-26.2-65.1.10.jar",
     "hash": "sha1-CMNWBIJB1Q2RVCAkzehLqLUd1x0="
   },
   "net.minecraftforge:mclanguage:26.2-65.1.5": {
@@ -14530,6 +14838,10 @@
   "net.minecraftforge:mclanguage:26.3-66.1.12": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/mclanguage/26.3-66.1.12/mclanguage-26.3-66.1.12.jar",
     "hash": "sha1-tUKvnp1ddAd1Lv7Df4WpVnkmAK4="
+  },
+  "net.minecraftforge:mclanguage:26.3-66.1.13": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/mclanguage/26.3-66.1.13/mclanguage-26.3-66.1.13.jar",
+    "hash": "sha1-CXqMoj0WPF82W5PDMxaVAYdZXy4="
   },
   "net.minecraftforge:mclanguage:26.3-66.1.5": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/mclanguage/26.3-66.1.5/mclanguage-26.3-66.1.5.jar",
@@ -14567,9 +14879,17 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/mclanguage/26.4-67.0.7/mclanguage-26.4-67.0.7.jar",
     "hash": "sha1-XF4lCM3u0b8A/CVJdmInNoUpIIA="
   },
+  "net.minecraftforge:mclanguage:26.4-67.0.8": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/mclanguage/26.4-67.0.8/mclanguage-26.4-67.0.8.jar",
+    "hash": "sha1-Nbwj9D7bEplqoCpOeHB7yqUE+Wo="
+  },
   "net.minecraftforge:mclanguage:26.4.1-68.0.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/mclanguage/26.4.1-68.0.0/mclanguage-26.4.1-68.0.0.jar",
     "hash": "sha1-i3oknWy88EO7Jp2JjWBJDtBcYJo="
+  },
+  "net.minecraftforge:mclanguage:26.4.1-68.0.1": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/mclanguage/26.4.1-68.0.1/mclanguage-26.4.1-68.0.1.jar",
+    "hash": "sha1-wEkzAnxZu4xHAQRQe8pi4qrMkIE="
   },
   "net.minecraftforge:mergetool-api:1.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/mergetool-api/1.0/mergetool-api-1.0.jar",
@@ -16142,6 +16462,14 @@
   "net.neoforged:neoforge:26.4.1.0-beta:universal": {
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.1.0-beta/neoforge-26.4.1.0-beta-universal.jar",
     "hash": "sha1-/nxBU3DZymmh9kJk9LH22C165CQ="
+  },
+  "net.neoforged:neoforge:26.4.1.3-beta:installer": {
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.1.3-beta/neoforge-26.4.1.3-beta-installer.jar",
+    "hash": "sha1-SF1oDLgtMjCBEnp9MH+vTIa+68Q="
+  },
+  "net.neoforged:neoforge:26.4.1.3-beta:universal": {
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.1.3-beta/neoforge-26.4.1.3-beta-universal.jar",
+    "hash": "sha1-+RPanlIgHgMdSUzWked1ROlNmFQ="
   },
   "net.neoforged:neoforgespi:8.0.0": {
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoforgespi/8.0.0/neoforgespi-8.0.0.jar",
