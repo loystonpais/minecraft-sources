@@ -1,5 +1,6 @@
 {
   "versions": [
+    "26.4.1",
     "26.4",
     "26.3",
     "26.2",
@@ -463,6 +464,16 @@
         "hash": "sha256-G3EIAi1ziqVYrkg0zDYfn8AIL2O51JYvIbGRhm5iRl0="
       },
       "hash": "md5-vINpwbau7A+1TrI0klueuQ=="
+    },
+    "26.4.1": {
+      "build": 2668,
+      "url": "https://api.purpurmc.org/v2/purpur/26.4.1/2668/download",
+      "server": {
+        "filename": "mojang_26.4.1.jar",
+        "url": "https://piston-data.mojang.com/v1/objects/20079a472e74225dc17f924ae69eb7710b372f58/server.jar",
+        "hash": "sha256-yp/2obJ+YD1KuzZg6wCIQBlnVHH4z+maT0ZZ0sef+pY="
+      },
+      "hash": "md5-Wtdm5syfkAI0bbisJ9qICw=="
     }
   }
 }
