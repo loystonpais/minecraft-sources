@@ -3194,5 +3194,9 @@
   "org.quiltmc:quilt-loader:0.31.0-beta.7": {
     "url": "https://maven.quiltmc.org/repository/release/org/quiltmc/quilt-loader/0.31.0-beta.7/quilt-loader-0.31.0-beta.7.jar",
     "sha256": "4392679da4ee9fac30555ce146b5cd80bb945d29c6c2f0529670d56333665efe"
+  },
+  "org.quiltmc:quilt-loader:0.31.0-beta.9": {
+    "url": "https://maven.quiltmc.org/repository/release/org/quiltmc/quilt-loader/0.31.0-beta.9/quilt-loader-0.31.0-beta.9.jar",
+    "sha256": "a2a00a324878cb4ff4a625ccc75d9f050e505f0463cf661137ed6162706150e4"
   }
 }

@@ -60,7 +60,7 @@
     "sha1": "a25db9d4d385ccda4825ae1b47a7a61d86e595af"
   },
   "com.google.code.findbugs:jsr305:3.0.2": {
-    "url": "https://maven.minecraftforge.net/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar",
+    "url": "https://libraries.minecraft.net/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar",
     "sha1": "25ea2e8b0c338a877313bd4672d3fe056ea78f0d"
   },
   "com.google.code.gson:gson:2.10.1": {
@@ -999,6 +999,10 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/1.20.1-47.4.28/fmlcore-1.20.1-47.4.28.jar",
     "sha1": "99808794b6f9f27ca527ad9db1203409fb8552f8"
   },
+  "net.minecraftforge:fmlcore:1.20.1-47.4.32": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/1.20.1-47.4.32/fmlcore-1.20.1-47.4.32.jar",
+    "sha1": "8b4addadcbb4e349c6ddbaad1bce5a3f3918f1f0"
+  },
   "net.minecraftforge:fmlcore:1.20.2-48.1.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/1.20.2-48.1.0/fmlcore-1.20.2-48.1.0.jar",
     "sha1": "07a8d252b70bac3cde4ec0e82bd816fe0212551d"
@@ -1230,6 +1234,10 @@
   "net.minecraftforge:fmlearlydisplay:1.20.1-47.4.28": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/1.20.1-47.4.28/fmlearlydisplay-1.20.1-47.4.28.jar",
     "sha1": "3dadce8bfe5d10799189cac6196ea1162a04b9ae"
+  },
+  "net.minecraftforge:fmlearlydisplay:1.20.1-47.4.32": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/1.20.1-47.4.32/fmlearlydisplay-1.20.1-47.4.32.jar",
+    "sha1": "f7879904e3c18960d31dea889b80adbfd969892d"
   },
   "net.minecraftforge:fmlearlydisplay:1.20.2-48.1.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/1.20.2-48.1.0/fmlearlydisplay-1.20.2-48.1.0.jar",
@@ -1502,6 +1510,10 @@
   "net.minecraftforge:fmlloader:1.20.1-47.4.28": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/1.20.1-47.4.28/fmlloader-1.20.1-47.4.28.jar",
     "sha1": "ef60cc90bbcd259cb40881e459c49a7350ed2002"
+  },
+  "net.minecraftforge:fmlloader:1.20.1-47.4.32": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/1.20.1-47.4.32/fmlloader-1.20.1-47.4.32.jar",
+    "sha1": "d2d684692aa76ffb33247171c64ec626ad80f1fc"
   },
   "net.minecraftforge:fmlloader:1.20.2-48.1.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/1.20.2-48.1.0/fmlloader-1.20.2-48.1.0.jar",
@@ -2138,6 +2150,14 @@
   "net.minecraftforge:forge:1.20.1-47.4.28:universal": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.28/forge-1.20.1-47.4.28-universal.jar",
     "sha1": "1c2208dc1db2a61ddb6d5dcbe8eae4fd44629e9d"
+  },
+  "net.minecraftforge:forge:1.20.1-47.4.32:installer": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.32/forge-1.20.1-47.4.32-installer.jar",
+    "sha1": "f0cc7ca229a7df939e17357ebf8078401879bd29"
+  },
+  "net.minecraftforge:forge:1.20.1-47.4.32:universal": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.32/forge-1.20.1-47.4.32-universal.jar",
+    "sha1": "19c971d45be49af2e5613fc22333ca2ad18d486b"
   },
   "net.minecraftforge:forge:1.20.2-48.1.0:installer": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.2-48.1.0/forge-1.20.2-48.1.0-installer.jar",
@@ -3035,6 +3055,10 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/1.20.1-47.4.28/javafmllanguage-1.20.1-47.4.28.jar",
     "sha1": "2f0765ea31561e9dfaf8eb8b54ac0548cd857559"
   },
+  "net.minecraftforge:javafmllanguage:1.20.1-47.4.32": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/1.20.1-47.4.32/javafmllanguage-1.20.1-47.4.32.jar",
+    "sha1": "ca381894cd39dc555605207633aa0664a8c53a33"
+  },
   "net.minecraftforge:javafmllanguage:1.20.2-48.1.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/1.20.2-48.1.0/javafmllanguage-1.20.2-48.1.0.jar",
     "sha1": "d034c6f69f1f1cf324bdd7bbc66896e67990bbef"
@@ -3294,6 +3318,10 @@
   "net.minecraftforge:lowcodelanguage:1.20.1-47.4.28": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/1.20.1-47.4.28/lowcodelanguage-1.20.1-47.4.28.jar",
     "sha1": "4e54a5f415a61888bd9c5d61b140ae5f86bf665f"
+  },
+  "net.minecraftforge:lowcodelanguage:1.20.1-47.4.32": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/1.20.1-47.4.32/lowcodelanguage-1.20.1-47.4.32.jar",
+    "sha1": "e158423b4ea3f6cfdd576262d01d883664b5ebd2"
   },
   "net.minecraftforge:lowcodelanguage:1.20.2-48.1.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/1.20.2-48.1.0/lowcodelanguage-1.20.2-48.1.0.jar",
@@ -3566,6 +3594,10 @@
   "net.minecraftforge:mclanguage:1.20.1-47.4.28": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/mclanguage/1.20.1-47.4.28/mclanguage-1.20.1-47.4.28.jar",
     "sha1": "4d3efb7da0466927cc5b1e4487c3d3c33ba842d0"
+  },
+  "net.minecraftforge:mclanguage:1.20.1-47.4.32": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/mclanguage/1.20.1-47.4.32/mclanguage-1.20.1-47.4.32.jar",
+    "sha1": "747b631a8d5ce92761ff7bf4b27210b4da2da973"
   },
   "net.minecraftforge:mclanguage:1.20.2-48.1.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/mclanguage/1.20.2-48.1.0/mclanguage-1.20.2-48.1.0.jar",
@@ -3912,7 +3944,7 @@
     "sha1": "ee9e9eaa0a35360dcfeac129ff4923215fd65904"
   },
   "net.sf.jopt-simple:jopt-simple:5.0.4": {
-    "url": "https://maven.minecraftforge.net/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar",
+    "url": "https://libraries.minecraft.net/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar",
     "sha1": "4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c"
   },
   "net.sf.jopt-simple:jopt-simple:6.0-alpha-3": {
@@ -4304,7 +4336,7 @@
     "sha1": "dc6ea1875f4d64fbc85e1691c95b96a3d8569c90"
   },
   "org.ow2.asm:asm:9.6": {
-    "url": "https://maven.minecraftforge.net/org/ow2/asm/asm/9.6/asm-9.6.jar",
+    "url": "https://libraries.minecraft.net/org/ow2/asm/asm/9.6/asm-9.6.jar",
     "sha1": "aa205cf0a06dbd8e04ece91c0b37c3f5d567546a"
   },
   "org.ow2.asm:asm:9.7": {

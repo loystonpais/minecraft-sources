@@ -194,5 +194,12 @@
     "channel": "STABLE",
     "url": "https://fill-data.papermc.io/v1/objects/b42e65870c967e066c4ec464fcebfa115658facb676e0cce6077116b094e0b78/velocity-4.4.1-1.jar",
     "sha256": "b42e65870c967e066c4ec464fcebfa115658facb676e0cce6077116b094e0b78"
+  },
+  "4.4.2-SNAPSHOT": {
+    "build": 2,
+    "time": "2026-12-19T22:34:31Z",
+    "channel": "BETA",
+    "url": "https://fill-data.papermc.io/v1/objects/082c594ad7a4676902327232e36932097a43671703fd5f34e1e19c539d457c86/velocity-4.4.2-SNAPSHOT-2.jar",
+    "sha256": "082c594ad7a4676902327232e36932097a43671703fd5f34e1e19c539d457c86"
   }
 }
