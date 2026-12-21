@@ -16507,6 +16507,14 @@
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.1.3-beta/neoforge-26.4.1.3-beta-universal.jar",
     "hash": "sha1-+RPanlIgHgMdSUzWked1ROlNmFQ="
   },
+  "net.neoforged:neoforge:26.4.1.4-beta:installer": {
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.1.4-beta/neoforge-26.4.1.4-beta-installer.jar",
+    "hash": "sha1-jQk/CkpvLzyYhs2oLiy+gPI8lUA="
+  },
+  "net.neoforged:neoforge:26.4.1.4-beta:universal": {
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.1.4-beta/neoforge-26.4.1.4-beta-universal.jar",
+    "hash": "sha1-JNH2eQ2rVsY/sAZE6zrKfoKoCAI="
+  },
   "net.neoforged:neoforgespi:8.0.0": {
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoforgespi/8.0.0/neoforgespi-8.0.0.jar",
     "hash": "sha1-UEgjwrS/7BiAt6gKk5r3Vw/xhi8="

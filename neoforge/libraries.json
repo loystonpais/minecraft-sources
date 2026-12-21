@@ -1415,6 +1415,14 @@
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.1.3-beta/neoforge-26.4.1.3-beta-universal.jar",
     "sha1": "f913da9e52201e031d494cd691e77544e94d9854"
   },
+  "net.neoforged:neoforge:26.4.1.4-beta:installer": {
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.1.4-beta/neoforge-26.4.1.4-beta-installer.jar",
+    "sha1": "8d093f0a4a6f2f3c9886cda82e2cbe80f23c9540"
+  },
+  "net.neoforged:neoforge:26.4.1.4-beta:universal": {
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.1.4-beta/neoforge-26.4.1.4-beta-universal.jar",
+    "sha1": "24d1f6790dab56c63fb00644eb3aca7e82a80802"
+  },
   "net.neoforged:neoforgespi:8.0.0": {
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoforgespi/8.0.0/neoforgespi-8.0.0.jar",
     "sha1": "504823c2b4bfec1880b7a80a939af7570ff1862f"
