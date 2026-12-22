@@ -483,6 +483,10 @@
     "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/earlydisplay/13.0.0/earlydisplay-13.0.0.jar",
     "sha1": "ffb56e6a27fdaef76c8e70b3f1a679bd0eece2a4"
   },
+  "net.neoforged.fancymodloader:earlydisplay:13.0.5": {
+    "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/earlydisplay/13.0.5/earlydisplay-13.0.5.jar",
+    "sha1": "2653a729f2e6ffb52978a9ba0269f049ec73a2ff"
+  },
   "net.neoforged.fancymodloader:earlydisplay:2.0.17": {
     "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/earlydisplay/2.0.17/earlydisplay-2.0.17.jar",
     "sha1": "d6af13e1290e79c7e4501a097cdd1bd50531f5f3"
@@ -618,6 +622,10 @@
   "net.neoforged.fancymodloader:loader:13.0.0": {
     "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/13.0.0/loader-13.0.0.jar",
     "sha1": "172f9e53ad657b575a09c6b67fb97f86ee01347b"
+  },
+  "net.neoforged.fancymodloader:loader:13.0.5": {
+    "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/13.0.5/loader-13.0.5.jar",
+    "sha1": "ea0313ce73218e7f6e5027b3b93e04152aeb0daf"
   },
   "net.neoforged.fancymodloader:loader:2.0.17": {
     "url": "https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/2.0.17/loader-2.0.17.jar",
@@ -1422,6 +1430,14 @@
   "net.neoforged:neoforge:26.4.1.4-beta:universal": {
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.1.4-beta/neoforge-26.4.1.4-beta-universal.jar",
     "sha1": "24d1f6790dab56c63fb00644eb3aca7e82a80802"
+  },
+  "net.neoforged:neoforge:26.4.1.5-beta:installer": {
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.1.5-beta/neoforge-26.4.1.5-beta-installer.jar",
+    "sha1": "1474923f4050055dd272f631f571e39665410c88"
+  },
+  "net.neoforged:neoforge:26.4.1.5-beta:universal": {
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.1.5-beta/neoforge-26.4.1.5-beta-universal.jar",
+    "sha1": "da3d95780c415c2d2ef78568086d9983c105c950"
   },
   "net.neoforged:neoforgespi:8.0.0": {
     "url": "https://maven.neoforged.net/releases/net/neoforged/neoforgespi/8.0.0/neoforgespi-8.0.0.jar",

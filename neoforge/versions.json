@@ -1,6 +1,12 @@
 {
   "26.4.1": [
     {
+      "version": "26.4.1.5-beta",
+      "releaseTime": "2026-12-21T23:21:44.325991+00:00",
+      "recommended": false,
+      "sha256": "fe108516a32338b8bc69f0a28ebc7423a0d0f6d721905bf98c8ff84cdfc6069b"
+    },
+    {
       "version": "26.4.1.4-beta",
       "releaseTime": "2026-12-20T18:29:12.756771+00:00",
       "recommended": false,
