@@ -1,10 +1,10 @@
 {
   "26.3": {
-    "build": 277,
-    "time": "2026-12-12T21:58:22Z",
+    "build": 278,
+    "time": "2026-12-23T17:38:36Z",
     "channel": "STABLE",
-    "url": "https://fill-data.papermc.io/v1/objects/7b1ede07ecd07adea3b6fa1f6438a4e05c9ad7884306f9f91529e702be66c425/paper-26.3-277.jar",
-    "sha256": "7b1ede07ecd07adea3b6fa1f6438a4e05c9ad7884306f9f91529e702be66c425",
+    "url": "https://fill-data.papermc.io/v1/objects/4f241ca112ac83c862ef6ccb06fa9b6f89a2e65a3ca20d0d3e0ab90815683a80/paper-26.3-278.jar",
+    "sha256": "4f241ca112ac83c862ef6ccb06fa9b6f89a2e65a3ca20d0d3e0ab90815683a80",
     "server": {
       "filename": "mojang_26.3.jar",
       "sha256": "d052f14d7a173734fba553711e5b570162e2f2a313267ee31a21b975a679be64",
@@ -852,11 +852,11 @@
     }
   },
   "26.4.1": {
-    "build": 83,
-    "time": "2026-12-22T13:22:05Z",
-    "channel": "ALPHA",
-    "url": "https://fill-data.papermc.io/v1/objects/ae8dee266402b69e05b4487ad6ffc184353ff190856be009f80e39af1892143e/paper-26.4.1-83.jar",
-    "sha256": "ae8dee266402b69e05b4487ad6ffc184353ff190856be009f80e39af1892143e",
+    "build": 88,
+    "time": "2026-12-23T17:45:45Z",
+    "channel": "BETA",
+    "url": "https://fill-data.papermc.io/v1/objects/063a920abf3c9ee50c1e17dae69cf6b15716790c3bd7c033f799d0e52052c06c/paper-26.4.1-88.jar",
+    "sha256": "063a920abf3c9ee50c1e17dae69cf6b15716790c3bd7c033f799d0e52052c06c",
     "server": {
       "filename": "mojang_26.4.1.jar",
       "sha256": "ca9ff6a1b27e603d4abb3660eb00884019675471f8cfe99a4f4659d2c79ffa96",

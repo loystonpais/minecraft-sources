@@ -1739,6 +1739,10 @@
     "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/26.4.1-68.0.1/fmlloader-26.4.1-68.0.1.jar",
     "sha1": "1752dcfea6b002f15d1f87a8a88d15433d2fbd06"
   },
+  "net.minecraftforge:fmlloader:26.4.1-68.0.2": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/26.4.1-68.0.2/fmlloader-26.4.1-68.0.2.jar",
+    "sha1": "d523666daa126cc8fd93638d588af67634bd6919"
+  },
   "net.minecraftforge:forge-transformers:1.21.10-60.1.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge-transformers/1.21.10-60.1.0/forge-transformers-1.21.10-60.1.0.jar",
     "sha1": "01fdb34276ffb6863fdda7aefb4e442104c2a3a3"
@@ -2874,6 +2878,18 @@
   "net.minecraftforge:forge:26.4.1-68.0.1:universal": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4.1-68.0.1/forge-26.4.1-68.0.1-universal.jar",
     "sha1": "c22d04d3d575c8fa5d81a65b13e528c4256ee01e"
+  },
+  "net.minecraftforge:forge:26.4.1-68.0.2:installer": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4.1-68.0.2/forge-26.4.1-68.0.2-installer.jar",
+    "sha1": "1e1a6a7159dced5e46e30978bef68146f879f7c2"
+  },
+  "net.minecraftforge:forge:26.4.1-68.0.2:shim": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4.1-68.0.2/forge-26.4.1-68.0.2-shim.jar",
+    "sha1": "7672dfe89ad757ffe7b9a26e4dd89f84f2bebec8"
+  },
+  "net.minecraftforge:forge:26.4.1-68.0.2:universal": {
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4.1-68.0.2/forge-26.4.1-68.0.2-universal.jar",
+    "sha1": "81ecaf4b9f4d444e44927657dcebae2381681692"
   },
   "net.minecraftforge:forgespi:0.13.0": {
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forgespi/0.13.0/forgespi-0.13.0.jar",
