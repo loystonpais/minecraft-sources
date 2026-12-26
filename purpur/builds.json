@@ -462,10 +462,10 @@
     }
   },
   "26.4.1": {
-    "build": 2668,
-    "time": 1797637805161,
-    "md5": "5ad766e6cc9f9002346db8ac27da880b",
-    "url": "https://api.purpurmc.org/v2/purpur/26.4.1/2668/download",
+    "build": 2669,
+    "time": 1798244710562,
+    "md5": "f2dff1e34763fa1170247b1c24629340",
+    "url": "https://api.purpurmc.org/v2/purpur/26.4.1/2669/download",
     "server": {
       "filename": "mojang_26.4.1.jar",
       "sha256": "ca9ff6a1b27e603d4abb3660eb00884019675471f8cfe99a4f4659d2c79ffa96",
