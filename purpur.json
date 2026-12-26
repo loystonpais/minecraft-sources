@@ -466,14 +466,14 @@
       "hash": "md5-vINpwbau7A+1TrI0klueuQ=="
     },
     "26.4.1": {
-      "build": 2668,
-      "url": "https://api.purpurmc.org/v2/purpur/26.4.1/2668/download",
+      "build": 2669,
+      "url": "https://api.purpurmc.org/v2/purpur/26.4.1/2669/download",
       "server": {
         "filename": "mojang_26.4.1.jar",
         "url": "https://piston-data.mojang.com/v1/objects/20079a472e74225dc17f924ae69eb7710b372f58/server.jar",
         "hash": "sha256-yp/2obJ+YD1KuzZg6wCIQBlnVHH4z+maT0ZZ0sef+pY="
       },
-      "hash": "md5-Wtdm5syfkAI0bbisJ9qICw=="
+      "hash": "md5-8t/x40dj+hFwJHscJGKTQA=="
     }
   }
 }
