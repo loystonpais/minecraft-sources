@@ -1,6 +1,6 @@
 {
   "versions": [
-    "26.4.1.5-beta",
+    "26.4.1.7-beta",
     "26.4.0.34-beta",
     "26.3.0.119",
     "26.2.0.95",
@@ -27,7 +27,7 @@
     "21.4.161",
     "21.3.100",
     "21.2.1-beta",
-    "21.1.268",
+    "21.1.269",
     "21.0.167",
     "20.6.144",
     "20.5.21-beta",
@@ -37,7 +37,7 @@
     "47.1.106"
   ],
   "game_versions": {
-    "26.4.1": "26.4.1.5-beta",
+    "26.4.1": "26.4.1.7-beta",
     "26.4": "26.4.0.34-beta",
     "26.3": "26.3.0.119",
     "26.2": "26.2.0.95",
@@ -64,7 +64,7 @@
     "1.21.4": "21.4.161",
     "1.21.3": "21.3.100",
     "1.21.2": "21.2.1-beta",
-    "1.21.1": "21.1.268",
+    "1.21.1": "21.1.269",
     "1.21": "21.0.167",
     "1.20.6": "20.6.144",
     "1.20.5": "20.5.21-beta",
@@ -74,7 +74,7 @@
     "1.20.1": "47.1.106"
   },
   "loaders": {
-    "26.4.1.5-beta": {
+    "26.4.1.7-beta": {
       "dependencies": [
         "io.github.zekerzhayard:ForgeWrapper:prism-2026-08-01",
         "net.neoforged.fancymodloader:earlydisplay:13.0.5",
@@ -106,7 +106,7 @@
         "org.jline:jline-terminal:3.20.0"
       ],
       "mainClass": "io.github.zekerzhayard.forgewrapper.installer.Main",
-      "installer": "net.neoforged:neoforge:26.4.1.5-beta:installer",
+      "installer": "net.neoforged:neoforge:26.4.1.7-beta:installer",
       "installerDependencies": [
         "net.neoforged.fancymodloader:earlydisplay:13.0.5",
         "net.neoforged.fancymodloader:loader:13.0.5",
@@ -136,7 +136,7 @@
         "com.google.j2objc:j2objc-annotations:3.1",
         "org.jline:jline-terminal:3.20.0",
         "net.neoforged.installertools:installertools:4.0.17:fatjar",
-        "net.neoforged:neoforge:26.4.1.5-beta:universal"
+        "net.neoforged:neoforge:26.4.1.7-beta:universal"
       ],
       "minecraftArguments": {
         "--username": "${auth_player_name}",
@@ -148,7 +148,7 @@
         "--accessToken": "${auth_access_token}",
         "--userType": "${user_type}",
         "--versionType": "${version_type}",
-        "--fml.neoForgeVersion": "26.4.1.5-beta",
+        "--fml.neoForgeVersion": "26.4.1.7-beta",
         "--fml.mcVersion": "26.4.1",
         "--fml.neoFormVersion": "1"
       }
@@ -2647,11 +2647,11 @@
         "--launchTarget": "forgeclient"
       }
     },
-    "21.1.268": {
+    "21.1.269": {
       "dependencies": [
         "io.github.zekerzhayard:ForgeWrapper:prism-2026-08-01",
-        "net.neoforged.fancymodloader:earlydisplay:4.0.45",
-        "net.neoforged.fancymodloader:loader:4.0.45",
+        "net.neoforged.fancymodloader:earlydisplay:4.0.46",
+        "net.neoforged.fancymodloader:loader:4.0.46",
         "net.neoforged.accesstransformers:at-modlauncher:10.0.1",
         "net.neoforged:accesstransformers:10.0.1",
         "net.neoforged:bus:8.0.5",
@@ -2696,10 +2696,10 @@
         "org.jline:jline-terminal:3.20.0"
       ],
       "mainClass": "io.github.zekerzhayard.forgewrapper.installer.Main",
-      "installer": "net.neoforged:neoforge:21.1.268:installer",
+      "installer": "net.neoforged:neoforge:21.1.269:installer",
       "installerDependencies": [
-        "net.neoforged.fancymodloader:earlydisplay:4.0.45",
-        "net.neoforged.fancymodloader:loader:4.0.45",
+        "net.neoforged.fancymodloader:earlydisplay:4.0.46",
+        "net.neoforged.fancymodloader:loader:4.0.46",
         "net.neoforged.accesstransformers:at-modlauncher:10.0.1",
         "net.neoforged:accesstransformers:10.0.1",
         "net.neoforged:bus:8.0.5",
@@ -2764,7 +2764,7 @@
         "commons-logging:commons-logging:1.2",
         "commons-collections:commons-collections:3.2.2",
         "net.neoforged.installertools:jarsplitter:2.1.2",
-        "net.neoforged:neoforge:21.1.268:universal"
+        "net.neoforged:neoforge:21.1.269:universal"
       ],
       "minecraftArguments": {
         "--username": "${auth_player_name}",
@@ -2776,8 +2776,8 @@
         "--accessToken": "${auth_access_token}",
         "--userType": "${user_type}",
         "--versionType": "${version_type}",
-        "--fml.neoForgeVersion": "21.1.268",
-        "--fml.fmlVersion": "4.0.45",
+        "--fml.neoForgeVersion": "21.1.269",
+        "--fml.fmlVersion": "4.0.46",
         "--fml.mcVersion": "1.21.1",
         "--fml.neoFormVersion": "20240808.144430",
         "--launchTarget": "forgeclient"
