@@ -1,6 +1,18 @@
 {
   "26.4.1": [
     {
+      "version": "26.4.1.7-beta",
+      "releaseTime": "2026-12-26T17:18:09.361973+00:00",
+      "recommended": false,
+      "sha256": "9893b4cd192b05a080ea98d20140da4e2da9ac5ef2f57d5724e8fe8031511996"
+    },
+    {
+      "version": "26.4.1.6-beta",
+      "releaseTime": "2026-12-26T17:12:27.655350+00:00",
+      "recommended": false,
+      "sha256": "3211ed602da1227664ecf0e451bdb82b11f9d04bf99d4fba19ed611f1e839a7e"
+    },
+    {
       "version": "26.4.1.5-beta",
       "releaseTime": "2026-12-21T23:21:44.325991+00:00",
       "recommended": false,
@@ -6138,6 +6150,12 @@
     }
   ],
   "1.21.1": [
+    {
+      "version": "21.1.269",
+      "releaseTime": "2026-12-26T23:14:24.215741+00:00",
+      "recommended": false,
+      "sha256": "405b9638471d7e667299ab5b24fc1c78925a8937cc82f551458988447349acd1"
+    },
     {
       "version": "21.1.268",
       "releaseTime": "2026-11-26T02:32:39.426189+00:00",
