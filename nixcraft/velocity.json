@@ -1,5 +1,6 @@
 {
   "versions": [
+    "4.4.2",
     "4.4.2-SNAPSHOT",
     "4.4.1",
     "4.4.1-SNAPSHOT",
@@ -201,10 +202,16 @@
       "hash": "sha256-tC5lhwyWfgZsTsRk/Ov6EVZY+stnbgzOYHcRawlOC3g="
     },
     "4.4.2-SNAPSHOT": {
-      "build": 3,
+      "build": 4,
       "channel": "BETA",
-      "url": "https://fill-data.papermc.io/v1/objects/7d66f450ad52088eebbe7405fcba2e20dfddd4abf614eb9219b8885ea89c37aa/velocity-4.4.2-SNAPSHOT-3.jar",
-      "hash": "sha256-fWb0UK1SCI7rvnQF/LouIN/d1Kv2FOuSGbiIXqicN6o="
+      "url": "https://fill-data.papermc.io/v1/objects/540bdf1832790bbaa475f37c29a8d1279495e126c7e1fadca0c871f4f33828a8/velocity-4.4.2-SNAPSHOT-4.jar",
+      "hash": "sha256-VAvfGDJ5C7qkdfN8KajRJ5SV4SbH4frcoMhx9PM4KKg="
+    },
+    "4.4.2": {
+      "build": 1,
+      "channel": "STABLE",
+      "url": "https://fill-data.papermc.io/v1/objects/14b79bd5d7fb75217d5933ba5582e41b4dcaf67a16e428c6969970430a214b7d/velocity-4.4.2-1.jar",
+      "hash": "sha256-FLeb1df7dSF9WTO6VYLkG03K9noW5CjGlplwQwohS30="
     }
   }
 }
