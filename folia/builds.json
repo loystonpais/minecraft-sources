@@ -154,5 +154,17 @@
       "sha256": "a524a10da550741785c8c3a0fb39047f106b0c7c2cfa255e8278cb6f1abe3f53",
       "url": "https://piston-data.mojang.com/v1/objects/8f3112a1049751cc472ec13e397eade5336ca7ae/server.jar"
     }
+  },
+  "26.4.1": {
+    "build": 3,
+    "time": "2027-01-02T00:04:21Z",
+    "channel": "ALPHA",
+    "url": "https://fill-data.papermc.io/v1/objects/8aa6f3ba1f98f5ab8508ffdec8b675573076aceecf52388024a0bec35bfd4c29/folia-26.4.1-3.jar",
+    "sha256": "8aa6f3ba1f98f5ab8508ffdec8b675573076aceecf52388024a0bec35bfd4c29",
+    "server": {
+      "filename": "mojang_26.4.1.jar",
+      "sha256": "ca9ff6a1b27e603d4abb3660eb00884019675471f8cfe99a4f4659d2c79ffa96",
+      "url": "https://piston-data.mojang.com/v1/objects/20079a472e74225dc17f924ae69eb7710b372f58/server.jar"
+    }
   }
 }
